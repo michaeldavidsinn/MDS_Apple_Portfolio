@@ -35,7 +35,7 @@ export const Contact = () => {
                 <ul className={styles.links}>
                     <li className={styles.link}>
                         <div className={styles.iconWrapper}>
-                            <img src={getImageurl("contact/emailIcon.png")} alt="Email icon" />
+                            <img src={getImageurl("contact/emailIcon.webp")} alt="Email icon" />
                         </div>
                         <div className={styles.emailWrapper}>
                             <a href="mailto:michaelsin04@gmail.com">michaelsin04@gmail.com</a>
@@ -50,7 +50,7 @@ export const Contact = () => {
                     </li>
                     <li className={styles.link}>
                         <div className={styles.iconWrapper}>
-                            <img src={getImageurl("contact/githubIcon.png")} alt="Github icon" />
+                            <img src={getImageurl("contact/githubIcon.webp")} alt="Github icon" />
                         </div>
                         <a href="https://www.github.com/michaeldavidsinn" target="_blank" rel="noopener noreferrer">
                             github.com/michaeldavidsinn
@@ -59,7 +59,7 @@ export const Contact = () => {
                     {/* Tambahan Link LinkedIn */}
                     <li className={styles.link}>
                         <div className={styles.iconWrapper}>
-                            <img src={getImageurl("contact/linkedinIcon.svg.png")} alt="LinkedIn icon" />
+                            <img src={getImageurl("contact/linkedinIcon.svg.webp")} alt="LinkedIn icon" />
                         </div>
                         <a href="https://www.linkedin.com/in/michael-david-sin-3b3aab256/" target="_blank" rel="noopener noreferrer">
                             linkedin.com/in/michael-david-sin

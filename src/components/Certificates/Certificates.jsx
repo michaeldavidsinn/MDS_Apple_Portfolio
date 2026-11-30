@@ -9,7 +9,7 @@ export const Certificates = () => {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: { staggerChildren: 0.2 }
+      transition: { staggerChildren: 0.1, duration: 0.3 }
     }
   };
 
@@ -27,7 +27,7 @@ export const Certificates = () => {
         variants={containerVariants}
         initial="hidden"
         whileInView="visible"
-        viewport={{ once: true, margin: "-50px" }}
+        viewport={{ once: true, amount: 0.05 }}
       >
         {certificates.map((cert, id) => (
           <CertificateCard key={id} certificate={cert} />

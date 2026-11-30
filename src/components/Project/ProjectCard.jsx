@@ -12,25 +12,32 @@ export const ProjectCard = ({
   // State untuk melacak indeks gambar yang sedang dibuka di lightbox
   const [selectedImageIndex, setSelectedImageIndex] = useState(null);
 
-  // Keyboard navigation untuk lightbox (Escape, ArrowLeft, ArrowRight)
+  // Keyboard navigation untuk modal & lightbox
   useEffect(() => {
-    if (selectedImageIndex === null) return;
     const handleKeyDown = (e) => {
       if (e.key === "Escape") {
-        setSelectedImageIndex(null);
-      } else if (e.key === "ArrowRight") {
-        if (detail?.images?.length) {
-          setSelectedImageIndex((prev) => (prev + 1) % detail.images.length);
+        if (selectedImageIndex !== null) {
+          setSelectedImageIndex(null);
+        } else if (isModalOpen) {
+          setIsModalOpen(false);
         }
-      } else if (e.key === "ArrowLeft") {
-        if (detail?.images?.length) {
-          setSelectedImageIndex((prev) => (prev - 1 + detail.images.length) % detail.images.length);
+      } else if (selectedImageIndex !== null) {
+        if (e.key === "ArrowRight") {
+          if (detail?.images?.length) {
+            setSelectedImageIndex((prev) => (prev + 1) % detail.images.length);
+          }
+        } else if (e.key === "ArrowLeft") {
+          if (detail?.images?.length) {
+            setSelectedImageIndex((prev) => (prev - 1 + detail.images.length) % detail.images.length);
+          }
         }
       }
     };
-    window.addEventListener("keydown", handleKeyDown);
+    if (isModalOpen || selectedImageIndex !== null) {
+      window.addEventListener("keydown", handleKeyDown);
+    }
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [selectedImageIndex, detail]);
+  }, [isModalOpen, selectedImageIndex, detail]);
 
   const cardVariants = {
     hidden: { opacity: 0, y: 30 },
@@ -173,12 +180,14 @@ export const ProjectCard = ({
               <button
                 className={styles.closeBtn}
                 onClick={() => setIsModalOpen(false)}
+                aria-label="Close project details"
               >
                 ×
               </button>
 
               <div className={styles.modalLayout}>
-                <div className={styles.modalSidebar}>
+                {/* Mobile Header: Visible only on small screens for clear title & icon above the fold */}
+                <div className={styles.mobileModalHeader}>
                   {appIcon && (
                     <img
                       src={getImageurl(appIcon)}
@@ -187,6 +196,17 @@ export const ProjectCard = ({
                     />
                   )}
                   <h2 className={styles.modalTitle}>{title}</h2>
+                </div>
+
+                <div className={styles.modalSidebar}>
+                  {appIcon && (
+                    <img
+                      src={getImageurl(appIcon)}
+                      alt={`${title} App Icon`}
+                      className={`${styles.modalAppIcon} ${styles.desktopOnlyIcon}`}
+                    />
+                  )}
+                  <h2 className={`${styles.modalTitle} ${styles.desktopOnlyTitle}`}>{title}</h2>
                   <div className={styles.modalMeta}>
                     <div className={styles.metaItem}>
                       <span className={styles.metaLabel}>Year</span>
@@ -257,7 +277,28 @@ export const ProjectCard = ({
                 </div>
 
                 <div className={styles.modalMain}>
-                  <p className={styles.modalDesc}>{detail.longDescription}</p>
+                  {detail.problem ? (
+                    <div className={styles.modalSections}>
+                      <div className={styles.modalBlock}>
+                        <h4 className={styles.blockTitle}>The Problem</h4>
+                        <p className={styles.blockText}>{detail.problem}</p>
+                      </div>
+                      <div className={styles.modalBlock}>
+                        <h4 className={styles.blockTitle}>Architecture & Solution</h4>
+                        <p className={styles.blockText}>{detail.solution}</p>
+                      </div>
+                      <div className={styles.modalBlock}>
+                        <h4 className={styles.blockTitle}>My Contribution</h4>
+                        <p className={styles.blockText}>{detail.contribution}</p>
+                      </div>
+                      <div className={styles.modalBlock}>
+                        <h4 className={styles.blockTitle}>Key Learning & Next Step</h4>
+                        <p className={styles.blockText}>{detail.takeaway}</p>
+                      </div>
+                    </div>
+                  ) : (
+                    <p className={styles.modalDesc}>{detail.longDescription}</p>
+                  )}
 
                   <div className={detail.portraitLayout ? styles.imageGridPortrait : styles.imageGrid}>
                     {detail.images.map((img, idx) => (

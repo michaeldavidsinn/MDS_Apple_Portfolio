@@ -103,13 +103,12 @@ export const Navbar = ({ onOpenCommandPalette }) => {
                                     setMenuOpen(false);
                                     onOpenCommandPalette?.();
                                 }}
-                                title="Command Palette (Cmd+K)"
-                                aria-label="Open Command Palette"
+                                title="Search Sections"
+                                aria-label="Open Search"
                             >
                                 <span className={styles.searchBtnText}>
-                                    <span>Search</span>
+                                    <span>🔍 Search sections...</span>
                                 </span>
-                                <kbd className={styles.cmdKbd}>⌘K</kbd>
                             </button>
 
                             <a 
@@ -130,23 +129,23 @@ export const Navbar = ({ onOpenCommandPalette }) => {
                                     className={styles.socialIcon}
                                     aria-label="GitHub"
                                 >
-                                    <img src={getImageurl("contact/githubIcon.png")} alt="GitHub" />
+                                    <img src={getImageurl("contact/githubIcon.webp")} alt="GitHub" />
                                 </a>
                                 <a 
-                                    href="https://www.linkedin.com/in/michaeldavidsinn" 
+                                    href="https://www.linkedin.com/in/michael-david-sin-3b3aab256/" 
                                     target="_blank" 
                                     rel="noopener noreferrer" 
                                     className={styles.socialIcon}
                                     aria-label="LinkedIn"
                                 >
-                                    <img src={getImageurl("contact/linkedinIcon.svg.png")} alt="LinkedIn" />
+                                    <img src={getImageurl("contact/linkedinIcon.svg.webp")} alt="LinkedIn" />
                                 </a>
                                 <a 
                                     href="mailto:michaelsin04@gmail.com" 
                                     className={styles.socialIcon}
                                     aria-label="Email"
                                 >
-                                    <img src={getImageurl("contact/emailIcon.png")} alt="Email" />
+                                    <img src={getImageurl("contact/emailIcon.webp")} alt="Email" />
                                 </a>
                             </div>
                         </div>
@@ -166,18 +165,20 @@ export const Navbar = ({ onOpenCommandPalette }) => {
                         <kbd className={styles.cmdKbd}>⌘K</kbd>
                     </button>
 
-                    {/* Hamburger Button untuk Mobile */}
-                    <button
-                        className={styles.menuToggleBtn}
-                        onClick={() => setMenuOpen(!menuOpen)}
-                        aria-label={menuOpen ? "Close menu" : "Open menu"}
-                    >
-                        <img 
-                            className={styles.menuBtn} 
-                            src={menuOpen ? getImageurl("nav/closeIcon.png") : getImageurl("nav/menuIcon.png")}
-                            alt="menu-button"
-                        />
-                    </button>
+                    {/* Hamburger Button untuk Mobile (Hanya tampil saat menu tertutup) */}
+                    {!menuOpen && (
+                        <button
+                            className={styles.menuToggleBtn}
+                            onClick={() => setMenuOpen(true)}
+                            aria-label="Open menu"
+                        >
+                            <img 
+                                className={styles.menuBtn} 
+                                src={getImageurl("nav/menuIcon.webp")}
+                                alt="menu-button"
+                            />
+                        </button>
+                    )}
                 </div>
             </nav>
     );

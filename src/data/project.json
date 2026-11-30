@@ -1,43 +1,14 @@
 [
   {
-    "title": "Dog Emotion Recognition System",
-    "badge": "🎓 Thesis • Flagship AI & Vision",
-    "categories": [
-      "AI & Machine Learning",
-      "iOS & Mobile"
-    ],
-    "appIcon": "appicon/icon_dogemotion.png",
-    "description": "Engineered an intelligent canine behavioral recognition and care recommendation system, combining fine-tuned YOLO11 computer vision with a high-performance cross-platform Flutter mobile client.",
-    "skills": [
-      "YOLO11",
-      "Python",
-      "Flutter",
-      "Computer Vision",
-      "Machine Learning"
-    ],
-    "detail": {
-      "isModal": true,
-      "year": "2026",
-      "role": "AI & Mobile Engineer",
-      "longDescription": "In my undergraduate thesis tackling real-time canine emotional state recognition under unpredictable domestic lighting and diverse dog breeds, I chose to fine-tune a lightweight YOLO11 architecture rather than deploying heavier multi-stage CNN backbones — prioritizing edge inference speed over marginal accuracy gains. I curated and annotated a multi-class canine facial dataset, engineered data augmentation pipelines in Python, and integrated real-time bounding-box inference into a cross-platform Flutter client. The result was a functional mobile prototype achieving 86.4% mAP with sub-50ms inference per frame on mobile hardware. If I did it again, I would incorporate temporal video sequence tracking (Transformers/LSTM) instead of single-frame classification to smooth out transient misclassifications.",
-      "images": [
-        "projects/dog_emotion/dog_1.png",
-        "projects/dog_emotion/dog_2.png",
-        "projects/dog_emotion/dog_3.png"
-      ]
-    },
-    "source": "https://github.com/michaeldavidsinn/Dog-Emotion-YOLO11-CloudInference"
-  },
-  {
     "title": "Pawsitive",
-    "badge": "🧠 Flagship Edge AI • Apple Academy",
+    "badge": "\ud83e\udde0 Flagship Edge AI \u2022 Apple Academy",
     "categories": [
       "Apple Academy",
       "AI & Machine Learning",
       "iOS & Mobile"
     ],
-    "appIcon": "appicon/icon_pawsitive.png",
-    "description": "A 100% offline-first Edge AI iOS app developed at Apple Developer Academy. Evolves my thesis model into Core ML, combining real-time emotion & bounding-box detection, Apple Vision breed classification with whitelist taxonomy, local Llama 3.2 1B SLM advice inference, and SwiftData persistence.",
+    "appIcon": "appicon/icon_pawsitive.webp",
+    "description": "An offline Edge AI iOS app built at Apple Developer Academy. Combines a Core ML emotion detection model, Apple Vision breed recognition, and an on-device quantized Meta Llama 3.2 1B SLM for pet care advice without cloud dependencies.",
     "skills": [
       "Swift",
       "Core ML",
@@ -50,26 +21,29 @@
       "isModal": true,
       "portraitLayout": true,
       "year": "2026",
-      "role": "Edge AI & iOS Engineer (Apple Developer Academy)",
-      "longDescription": "In a fast-paced Apple Developer Academy challenge with zero guaranteed internet connectivity for outdoor pet owners, I chose to evolve my thesis into a 100% offline-first Edge AI architecture on iOS — selecting local Core ML and an on-device 1B SLM over cloud APIs like Gemini or OpenAI. I converted custom vision weights to Core ML with an AVFoundation camera pipeline, integrated a quantized Meta Llama 3.2 1B Instruct model (GGUF Q4_K_M via llama.cpp inside a native Swift actor), and built an automated SwiftData persistence layer. The result was a fully offline app running real-time emotion/breed detection and generating structured pet care advice in under 2 seconds in complete flight mode with zero recurring API costs. If I did it again, I would implement dynamic KV-cache pruning to further minimize thermal throttling during extended inference sessions.",
+      "role": "iOS & Edge AI Developer (Apple Developer Academy)",
+      "problem": "Pet owners frequently need behavior insights outdoors without reliable internet access, while cloud AI APIs introduce monthly costs and latency.",
+      "solution": "Built a 100% offline pipeline using Core ML for vision inference, Apple Vision for breed identification, and llama.cpp wrapped in a Swift actor to run a quantized Llama 3.2 1B model locally. Results are saved offline with SwiftData.",
+      "contribution": "Trained and converted the vision model to Core ML, integrated the local SLM runtime via Swift concurrency, and designed the reactive SwiftUI interface.",
+      "takeaway": "Running a 1B model on-device requires careful memory budget management; caching prompt embeddings and optimizing thermal load are key next iterations.",
       "images": [
-        "projects/pawsitive/pawsitive_1.PNG",
-        "projects/pawsitive/pawsitive_2.PNG",
-        "projects/pawsitive/pawsitive_3.PNG",
-        "projects/pawsitive/pawsitive_4.PNG"
+        "projects/pawsitive/pawsitive_1.webp",
+        "projects/pawsitive/pawsitive_2.webp",
+        "projects/pawsitive/pawsitive_3.webp",
+        "projects/pawsitive/pawsitive_4.webp"
       ]
     },
     "source": "https://github.com/michaeldavidsinn/Pawsitive"
   },
   {
     "title": "BasketYuk",
-    "badge": "📱 App Store | 100+ Downloads",
+    "badge": "\ud83d\udcf1 App Store | 100+ Downloads",
     "categories": [
       "iOS & Mobile",
       "Full-Stack Web"
     ],
-    "appIcon": "appicon/icon_basketyuk.png",
-    "description": "A live digital ecosystem for the Indonesian basketball community. Currently available on the App Store with 100+ downloads, featuring tournament tracking, club management, and ticketing.",
+    "appIcon": "appicon/icon_basketyuk.webp",
+    "description": "A live mobile platform on the iOS App Store serving Indonesian basketball communities, featuring tournament brackets, club administration, team rosters, and payment gateway integration.",
     "appStoreUrl": "https://apps.apple.com/id/app/basketyuk-id/id6763760296",
     "status": "active",
     "skills": [
@@ -84,13 +58,16 @@
       "portraitLayout": true,
       "year": "2024 - Present",
       "role": "Mobile & Backend Developer",
-      "longDescription": "In building an all-in-one digital ecosystem for the Indonesian basketball community with strict budget constraints and tight tournament schedules, I chose a shared Flutter mobile codebase paired with a centralized Laravel 12 REST API instead of native Swift/Kotlin — trading platform-specific UI nuances for rapid cross-platform parity and unified backend logic. I architected the relational MySQL schema, implemented real-time tournament bracket generators, built Tripay payment gateway webhooks, and handled AWS S3 media uploads. The result was a live product launched on the Apple App Store with 100+ active downloads, zero transaction loss across production events, and active tournament onboarding. As the platform continues to scale in production, my current engineering focus is implementing bidirectional WebSocket pub/sub (Pusher/Soketi) for instant court scoreboards to eliminate polling overhead during peak tournament traffic.",
+      "problem": "Amateur basketball tournament coordinators were managing schedules, scoring sheets, and registration payments manually across spreadsheets and chat groups.",
+      "solution": "Shipped a cross-platform mobile client with a centralized Laravel REST API. Integrated automated tournament bracket generation, Tripay payment webhook processing, and cloud media storage on AWS S3.",
+      "contribution": "Designed the relational database schema, developed core API endpoints in Laravel, built the mobile UI in Flutter, and managed the Apple App Store release process.",
+      "takeaway": "Currently working on replacing polling endpoints with WebSocket channels to provide instant scoreboard updates during live games.",
       "images": [
-        "projects/basketyuk/basketyuk_1.PNG",
-        "projects/basketyuk/basketyuk_2.PNG",
-        "projects/basketyuk/basketyuk_3.PNG",
-        "projects/basketyuk/basketyuk_4.PNG",
-        "projects/basketyuk/basketyuk_5.PNG"
+        "projects/basketyuk/basketyuk_1.webp",
+        "projects/basketyuk/basketyuk_2.webp",
+        "projects/basketyuk/basketyuk_3.webp",
+        "projects/basketyuk/basketyuk_4.webp",
+        "projects/basketyuk/basketyuk_5.webp"
       ]
     },
     "source": [
@@ -107,14 +84,14 @@
   },
   {
     "title": "Dogtective Riddle",
-    "badge": "🎮 2D SpriteKit Game • App Store",
+    "badge": "\ud83c\udfae 2D SpriteKit Game \u2022 App Store",
     "categories": [
       "Apple Academy",
       "iOS & Mobile",
       "Game & Interactive"
     ],
-    "appIcon": "appicon/icon_dogtective.png",
-    "description": "An interactive 2D detective narrative puzzle game published on the App Store, engineered at Apple Developer Academy with Swift and SpriteKit. Designed as a 15-minute eudaimonic casual experience where players solve the mystery of stolen bones across the canine city.",
+    "appIcon": "appicon/icon_dogtective.webp",
+    "description": "A 2D narrative detective mystery puzzle game published on the Apple App Store, built with Swift and SpriteKit during an Apple Developer Academy sprint.",
     "appStoreUrl": "https://apps.apple.com/app/dogtective-riddle/id6768240824",
     "skills": [
       "Swift",
@@ -128,93 +105,134 @@
       "portraitLayout": false,
       "year": "2026",
       "role": "iOS & Gameplay Developer (Apple Developer Academy)",
-      "longDescription": "In an Apple Developer Academy game sprint aimed at alleviating daily burnout through a 15-minute narrative puzzle experience, I chose 2D SpriteKit with native state machines over heavy third-party engines like Unity — prioritizing instant startup times, zero battery drain, and native Apple HIG compliance. I engineered the police headquarters scene state machine, implemented dynamic urban district map progression, built dialogue clue-deduction puzzles, and managed inventory persistence with Lottie cutscene integration. The result was a shipped and approved title on the Apple App Store, maintaining steady 60 FPS across all supported iPhone devices with zero crash reports. If I did it again, I would build an external level-editor JSON parser earlier in development instead of hardcoding scene coordinates, which would have accelerated puzzle testing.",
+      "problem": "Designing a casual 15-minute story-driven puzzle game that launches instantly with minimal memory footprint and zero third-party engine overhead.",
+      "solution": "Built entirely using Apple's native 2D SpriteKit framework and state machines instead of heavier game engines, keeping the binary small and adhering strictly to Apple HIG.",
+      "contribution": "Engineered scene transitions, district map navigation, clue-deduction puzzle mechanics, and inventory state persistence in a collaborative team repository.",
+      "takeaway": "Building an external JSON level parser early on would have made scene and puzzle iteration much faster than coordinate-based positioning.",
       "images": [
-        "projects/dogtective/dogtective_1.PNG",
-        "projects/dogtective/dogtective_2.PNG",
-        "projects/dogtective/dogtective_3.PNG",
-        "projects/dogtective/dogtective_4.PNG",
-        "projects/dogtective/dogtective_5.PNG",
-        "projects/dogtective/dogtective_6.PNG",
-        "projects/dogtective/dogtective_7.png",
-        "projects/dogtective/dogtective_8.PNG"
+        "projects/dogtective/dogtective_1.webp",
+        "projects/dogtective/dogtective_2.webp",
+        "projects/dogtective/dogtective_3.webp",
+        "projects/dogtective/dogtective_4.webp",
+        "projects/dogtective/dogtective_5.webp",
+        "projects/dogtective/dogtective_6.webp",
+        "projects/dogtective/dogtective_7.webp",
+        "projects/dogtective/dogtective_8.webp"
       ]
     },
     "source": "https://github.com/beebeewijaya-tech/dogtective.git"
   },
   {
+    "title": "Dog Emotion Recognition System",
+    "badge": "\ud83c\udf93 Undergraduate Thesis \u2022 AI & Vision",
+    "categories": [
+      "AI & Machine Learning",
+      "iOS & Mobile"
+    ],
+    "appIcon": "appicon/icon_dogemotion.webp",
+    "description": "Undergraduate thesis at Universitas Ciputra deploying fine-tuned YOLO11n on DogFACS standards. Evaluated across 3,163 curated images with FastAPI & Ngrok cloud inference to a Flutter client, achieving 0.869 mAP@50 and 18.4ms server inference.",
+    "skills": [
+      "YOLO11",
+      "Python",
+      "Flutter",
+      "Computer Vision",
+      "PyTorch"
+    ],
+    "detail": {
+      "isModal": true,
+      "year": "2026",
+      "role": "AI & Mobile Engineer (Thesis)",
+      "problem": "Dog owners frequently misinterpret non-verbal canine stress and aggression cues (e.g. projection bias), increasing bite risks. Existing computer vision studies often suffered from background noise bias and lacked standardized Action Unit mapping.",
+      "solution": "Engineered a single-stage YOLO11n pipeline mapped to the Dog Facial Action Coding System (DogFACS: Happy, Alert, Angry). Built a cloud inference prototype connecting an iPhone client to a FastAPI server with MPS acceleration.",
+      "contribution": "Curated and annotated 3,163 cleaned images from 5,595 raw samples with 15% ROI face padding, trained YOLO11n (0.869 mAP@50, 0.803 F1-score on test set, 18.4ms GPU inference), built the Flutter mobile client, and conducted UAT with 2 professional trainers and 5 dog owners.",
+      "takeaway": "While static face detection achieved high accuracy, expert evaluation revealed that static single frames cannot capture dynamic behavioral context; on-device Core ML video sequence tracking was recommended as the next milestone.",
+      "images": [
+        "projects/dog_emotion/dog_1.webp",
+        "projects/dog_emotion/dog_2.webp",
+        "projects/dog_emotion/dog_3.webp"
+      ]
+    },
+    "source": "https://github.com/michaeldavidsinn/Dog-Emotion-YOLO11-CloudInference"
+  },
+  {
     "title": "Should I Really?",
-    "badge": "🎮 Interactive Sim • Apple Academy",
+    "badge": "\ud83c\udfae Educational Sim \u2022 Apple Academy",
     "categories": [
       "Apple Academy",
       "iOS & Mobile",
       "Game & Interactive"
     ],
-    "appIcon": "appicon/icon_shouldireally.png",
-    "description": "An interactive social media simulation game developed at Apple Developer Academy using Swift. Built to address high school digital literacy pain points discovered through educator interviews, simulating high school life from 10th grade to graduation with Framing & Caption metrics and branching outcomes.",
+    "appIcon": "appicon/icon_shouldireally.webp",
+    "description": "An interactive digital literacy simulation iOS app developed at Apple Developer Academy with Swift, modeling social media decision dilemmas across high school student scenarios.",
     "skills": [
       "Swift",
       "iOS",
-      "State Persistence",
       "Accessibility",
-      "Unit Testing"
+      "Unit Testing",
+      "XCTest"
     ],
     "detail": {
       "isModal": true,
       "portraitLayout": true,
       "year": "2026",
       "role": "iOS & Core Logic Developer (Apple Developer Academy)",
-      "longDescription": "In an Apple Developer Academy project tackling high school digital literacy dilemmas where educator interviews revealed severe student attention constraints, I chose a 6-round branching scenario simulation in pure Swift rather than a gamified quiz or passive video — trading content volume for emotional consequence and replayability. I built the interactive social feed UI, engineered the underlying dual-metric evaluation engine scoring visual Framing and textual Caption choices, implemented XCTest suites, and integrated native Apple Accessibility (VoiceOver, Dynamic Type). The result was a validated educational sim tested with high school educators with 100% test coverage on core scoring algorithms and seamless VoiceOver compatibility. If I did it again, I would introduce randomized scenario permutations between playthroughs to increase long-term replay value beyond the 6 primary narrative arcs.",
+      "problem": "High school students struggle with consequences of digital oversharing when taught purely through passive lectures and traditional slides.",
+      "solution": "Created an interactive branching social feed simulation in pure Swift where user caption and framing choices produce dynamic narrative consequences.",
+      "contribution": "Implemented the feed UI, developed the dual-metric scoring engine, wrote unit tests for game logic, and integrated VoiceOver accessibility support.",
+      "takeaway": "User testing with educators highlighted the importance of clear end-of-round feedback over complex scoring formulas.",
       "images": [
-        "projects/shouldireally/shouldireally_1.PNG",
-        "projects/shouldireally/shouldireally_2.PNG",
-        "projects/shouldireally/shouldireally_3.PNG",
-        "projects/shouldireally/shouldireally_4.PNG",
-        "projects/shouldireally/shouldireally_5.PNG",
-        "projects/shouldireally/shouldireally_6.PNG",
-        "projects/shouldireally/shouldireally_7.PNG",
-        "projects/shouldireally/shouldireally_8.PNG"
+        "projects/shouldireally/shouldireally_1.webp",
+        "projects/shouldireally/shouldireally_2.webp",
+        "projects/shouldireally/shouldireally_3.webp",
+        "projects/shouldireally/shouldireally_4.webp",
+        "projects/shouldireally/shouldireally_5.webp",
+        "projects/shouldireally/shouldireally_6.webp",
+        "projects/shouldireally/shouldireally_7.webp",
+        "projects/shouldireally/shouldireally_8.webp"
       ]
     },
     "source": "https://github.com/deusgvrl/should-i-really.git"
   },
   {
-    "title": "Ubinkayu ERP",
-    "badge": "🏢 Enterprise System • 200+ POs",
+    "title": "Ubinkayu Production ERP & Logistics",
+    "badge": "\ud83c\udfe2 Client Project \u2022 200+ POs Processed",
     "categories": [
       "Full-Stack Web"
     ],
-    "imageSrc": "projects/ubinkayu/ubinkayu_1.png",
-    "description": "Architected an enterprise production management & PO tracking system (Desktop Electron & Web) deployed across PT Ubinkayu's manufacturing pipeline, processing 200+ Purchase Orders from factory floor to executive leadership.",
+    "imageSrc": "projects/ubinkayu/ubinkayu_1.webp",
+    "description": "Custom production management, PO tracking system, and corporate logistics web portal built for PT Ubinkayu Indonesia, digitizing manufacturing workflows across 200+ purchase orders.",
     "skills": [
       "Electron",
       "React",
       "Node.js",
       "TypeScript",
-      "Google APIs"
+      "REST API"
     ],
     "detail": {
       "isModal": true,
       "year": "2025",
-      "role": "Lead Full-Stack Developer",
-      "longDescription": "At manufacturing firm PT Ubinkayu where factory-floor operators and executives relied on fragmented, slow paper logs across physical production sites, I chose an Electron and React desktop-web hybrid instead of an off-the-shelf SaaS ERP — prioritizing bespoke shop-floor workflows and offline resilience over generic subscription software. I architected role-tailored interfaces from factory workers (photo progress verification) to C-suite leadership (financial health & stock levels), synced real-time data via Google Sheets APIs, and embedded an AI business query assistant. The result was full digitalization of the factory operations, successfully processing 200+ Purchase Orders end-to-end and eliminating multi-day production reconciliation bottlenecks. If I did it again, I would adopt SQLite with local-first CRDT syncing instead of direct Google API sync to guarantee zero data loss during unstable factory-floor Wi-Fi outages.",
+      "role": "Full-Stack Developer (Contract)",
+      "problem": "Factory operators and executive leadership relied on fragmented paper logs across physical production sites, leading to multi-day purchase order reconciliation bottlenecks.",
+      "solution": "Architected a desktop Electron & React web platform with role-tailored workflows (photo progress verification for factory floor, financial/stock dashboards for executives), deployed the official corporate logistics portal, and integrated an AI business query assistant.",
+      "contribution": "Architected the frontend in React & TypeScript, packaged the desktop build in Electron, built inventory and PO tracking for 200+ production orders, and shipped the company corporate presence.",
+      "takeaway": "Factory floor connectivity is unpredictable; implementing local-first SQLite sync before cloud upload ensures zero progress logging downtime.",
       "images": [
-        "projects/ubinkayu/ubinkayu_1.png",
-        "projects/ubinkayu/ubinkayu_2.png",
-        "projects/ubinkayu/ubinkayu_3.png",
-        "projects/ubinkayu/ubinkayu_4.png"
+        "projects/ubinkayu/ubinkayu_1.webp",
+        "projects/ubinkayu/ubinkayu_2.webp",
+        "projects/ubinkayu/ubinkayu_3.webp",
+        "projects/ubinkayu/ubinkayu_4.webp"
       ]
     },
     "source": "https://github.com/michaeldavidsinn/ubinkayu-erp1"
   },
   {
     "title": "GreenThumb",
-    "badge": "🍎 Apple Ecosystem",
+    "badge": "\ud83c\udf4e Apple Ecosystem \u2022 macOS & iOS",
     "categories": [
       "iOS & Mobile"
     ],
-    "appIcon": "appicon/icon_greenthumb.jpg",
-    "description": "Engineered a native multi-platform botanical cataloging and identification application for iOS and macOS using Swift and SwiftUI, featuring modular view architectures and responsive local persistence.",
+    "appIcon": "appicon/icon_greenthumb.webp",
+    "description": "A native multi-platform botanical cataloging app built with Swift and SwiftUI, featuring adaptive master-detail navigation split views across iOS and macOS.",
     "skills": [
       "Swift",
       "SwiftUI",
@@ -225,276 +243,21 @@
       "isModal": true,
       "year": "2024",
       "role": "Native iOS / macOS Developer",
-      "longDescription": "In creating an accessible botanical cataloging tool for plant enthusiasts managing multi-device collections across macOS and iOS, I chose a unified Swift and SwiftUI architecture with reactive state management over a cross-platform web view — trading platform portability for buttery-smooth native desktop/mobile integration. I built adaptive master-detail navigation split-views across iPhone and Mac displays, implemented responsive local collection persistence, and structured modular botanical category schemas. The result was a clean, responsive native Apple app with sub-second collection searching and seamless layout adaptation between handheld and desktop form factors. If I did it again, I would integrate Apple's Vision framework for automated leaf disease identification rather than relying solely on manual taxonomy inputs.",
+      "problem": "Building a unified plant catalog experience that feels native on both touch-first iOS devices and mouse/keyboard macOS workspaces.",
+      "solution": "Leveraged SwiftUI NavigationSplitView to provide responsive sidebar layouts on macOS and adaptive navigation stacks on iOS from a single shared codebase.",
+      "contribution": "Implemented local collection storage, plant taxonomy views, and UI layout adaptations across device form factors.",
+      "takeaway": "Using platform-specific modifiers selectively is critical when sharing SwiftUI views between iOS and macOS.",
       "images": [
-        "projects/greenthumb/greenthumb_1.png",
-        "projects/greenthumb/greenthumb_2.png",
-        "projects/greenthumb/greenthumb_3.png",
-        "projects/greenthumb/greenthumb_4.png",
-        "projects/greenthumb/greenthumb_5.png",
-        "projects/greenthumb/greenthumb_6.png",
-        "projects/greenthumb/greenthumb_7.png",
-        "projects/greenthumb/greenthumb_8.png"
+        "projects/greenthumb/greenthumb_1.webp",
+        "projects/greenthumb/greenthumb_2.webp",
+        "projects/greenthumb/greenthumb_3.webp",
+        "projects/greenthumb/greenthumb_4.webp",
+        "projects/greenthumb/greenthumb_5.webp",
+        "projects/greenthumb/greenthumb_6.webp",
+        "projects/greenthumb/greenthumb_7.webp",
+        "projects/greenthumb/greenthumb_8.webp"
       ]
     },
     "source": "https://github.com/LouisSetyandaru/GreenThumb.git"
-  },
-  {
-    "title": "ScribeSoul",
-    "badge": "🤖 Native Android • HealthTech",
-    "categories": [
-      "iOS & Mobile"
-    ],
-    "appIcon": "appicon/icon_scribesoul.png",
-    "description": "A native Android mental health and emotional stabilization application engineered with Kotlin and Firebase, featuring interactive art therapy drawing, mood stabilization tracking, and therapist consultation discovery.",
-    "skills": [
-      "Kotlin",
-      "Firebase",
-      "Android SDK",
-      "Cloud Firestore",
-      "Canvas API"
-    ],
-    "detail": {
-      "isModal": true,
-      "portraitLayout": true,
-      "year": "2026",
-      "role": "Mobile & Backend Developer (Contract)",
-      "longDescription": "In a 3-person agile contract squad developing a mental health stabilization app for users undergoing acute emotional distress, I chose native Kotlin with low-level Android Canvas APIs rather than high-level third-party drawing libraries — prioritizing instant touch response and custom brush smoothing for therapeutic calming effects. I engineered the interactive art therapy canvas, built the home feed and mood tracking workflows using MVVM architecture, and implemented the full Firebase backend (Firestore real-time sync, Auth, and Storage). The result was a stable Android MVP with sub-16ms touch latency on low-end test devices, enabling smooth emotional release drawing and verified therapist appointment inquiries. If I did it again, I would implement local encrypted Room caching for drawings before cloud upload to guarantee zero artwork loss during intermittent connectivity.",
-      "images": [
-        "projects/scribesoul/scribesoul_1.jpg",
-        "projects/scribesoul/scribesoul_2.jpg",
-        "projects/scribesoul/scribesoul_3.jpg",
-        "projects/scribesoul/scribesoul_4.jpg",
-        "projects/scribesoul/scribesoul_5.jpg",
-        "projects/scribesoul/scribesoul_6.jpg"
-      ]
-    },
-    "source": "https://github.com/michaeldavidsinn/scribesoul.git"
-  },
-  {
-    "title": "STRYD",
-    "badge": "🏃 SportsTech & Social Fitness",
-    "categories": [
-      "iOS & Mobile",
-      "Full-Stack Web",
-      "AI & Machine Learning"
-    ],
-    "appIcon": "appicon/icon_stryd.png",
-    "description": "A comprehensive social running and sports analytics application built with Kotlin and Laravel, featuring real-time GPS route tracking with Google Maps, group running sessions, gear mileage monitoring, social feeds, and mathematical performance prediction models.",
-    "skills": [
-      "Kotlin",
-      "Laravel",
-      "MySQL",
-      "Google Maps API",
-      "Predictive Analytics"
-    ],
-    "detail": {
-      "isModal": true,
-      "portraitLayout": true,
-      "year": "2024",
-      "role": "Lead Mobile & Full-Stack Engineer (Contract)",
-      "longDescription": "In developing a contract social running application where runners frequently train in areas with fluctuating GPS accuracy and varying cellular coverage, I chose native Kotlin paired with Google Maps SDK and a dedicated Laravel API backend rather than an all-in-one Firebase prototype — prioritizing precision telemetry handling and complex relational running club logic. I integrated real-time GPS path tracking and elevation profiling, implemented gear mileage degradation counters to alert footwear wear-out, and built collaborative group running session pipelines. The result was an end-to-end fitness telemetry platform capable of live route plotting with minimal battery drain and verified pace split calculations. If I did it again, I would implement Kalman filtering algorithms on device to smooth out GPS jitter and multipath errors when runners traverse tall urban canyons.",
-      "images": [
-        "projects/stryd/stryd_1.png",
-        "projects/stryd/stryd_2.png",
-        "projects/stryd/stryd_3.png",
-        "projects/stryd/stryd_4.png",
-        "projects/stryd/stryd_5.png"
-      ]
-    },
-    "source": "https://github.com/michaeldavidsinn/STRYD"
-  },
-  {
-    "title": "BikeFlow",
-    "categories": [
-      "AI & Machine Learning",
-      "Full-Stack Web"
-    ],
-    "imageSrc": "projects/project_bikeflow.png",
-    "description": "Developed a predictive urban mobility analytics platform leveraging time-series machine learning (SARIMAX) to forecast municipal bike-sharing demand against seasonal and meteorological variables.",
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "JavaScript",
-      "Full-Stack"
-    ],
-    "detail": {
-      "isModal": true,
-      "year": "2024",
-      "role": "AI & Full-Stack Engineer",
-      "longDescription": "In an urban mobility research initiative addressing municipal bike-sharing imbalances during seasonal and extreme weather shifts, I chose an econometric SARIMAX statistical time-series model in Python over a black-box deep neural net — trading speculative hyperparameter tuning for transparent, interpretable meteorological coefficient weights. I engineered environmental variance features (temperature, precipitation, humidity), tuned seasonal autoregressive parameters, and connected the analytical model to a lightweight interactive web scenario dashboard. The result was a forecast pipeline predicting municipal bike station demand with an RMSE reduction of 18% compared to baseline moving-average models. If I did it again, I would integrate real-time public transit delay feeds into the exogenous feature matrix to capture immediate transit breakdown spillover demand.",
-      "images": [
-        "projects/bikeflow/bikeflow_1.png",
-        "projects/bikeflow/bikeflow_2.png",
-        "projects/bikeflow/bikeflow_3.png"
-      ]
-    },
-    "source": "https://github.com/ImiaFeder/bikeShare.git"
-  },
-  {
-    "title": "YuccaGPT",
-    "categories": [
-      "AI & Machine Learning",
-      "Full-Stack Web"
-    ],
-    "imageSrc": "projects/project_yuccagpt.png",
-    "description": "Architected an interactive voice-enabled information portal integrating Python, Google Cloud Text-to-Speech (TTS), and a modern React frontend for real-time conversational responses.",
-    "skills": [
-      "React",
-      "Python",
-      "Google Cloud",
-      "JavaScript"
-    ],
-    "detail": {
-      "isModal": true,
-      "year": "2024",
-      "role": "Full-Stack & Cloud AI Developer",
-      "longDescription": "In a campus project aiming to assist prospective students with rapid audio-visual admissions inquiries without staff intervention, I chose Google Cloud Text-to-Speech (TTS) microservices paired with a lightweight React client rather than hosting a heavy self-hosted speech synthesis model — trading local control for near-instant response latency and human-like natural pronunciation. I built asynchronous Python audio synthesis pipelines, structured question-answering routing logic, and engineered a responsive, accessible React interface with fluid audio playback controls. The result was an operational voice inquiry portal capable of synthesizing contextual admissions responses in under 1.2 seconds across web browsers. If I did it again, I would implement client-side audio streaming via WebSockets rather than awaiting full MP3 buffer generation to reduce time-to-first-sound.",
-      "images": [
-        "projects/yuccagpt/yuccagpt_1.png"
-      ]
-    },
-    "source": "https://github.com/NiCS16/yucca_ai_alp.git"
-  },
-  {
-    "title": "Allegro Music Education Centre",
-    "badge": "🎵 Institutional Brand Showcase",
-    "categories": [
-      "Full-Stack Web"
-    ],
-    "imageSrc": "projects/allegro/allegro_1.png",
-    "description": "Architected a comprehensive digital presence and company profile for Allegro Music Education Centre, celebrating 20 years of musical pedagogy with full curriculum catalogs, educator credentials, student achievements, and interactive enrollment pathways.",
-    "skills": [
-      "JavaScript",
-      "HTML5",
-      "CSS3",
-      "Responsive Design",
-      "Vercel"
-    ],
-    "detail": {
-      "isModal": true,
-      "year": "2024",
-      "role": "Lead Frontend & Web Developer",
-      "longDescription": "For a renowned music academy with nearly two decades of pedagogical heritage needing a digital transformation to modernize enrollment, I chose lightweight semantic vanilla web technologies (HTML5, CSS3, JavaScript) deployed on Vercel over heavy CMS frameworks like WordPress — trading dynamic plugin bloat for lightning-fast load times and zero hosting maintenance costs. I structured modular course catalogs (piano, violin, vocal, ensemble), engineered the 20-year institutional history narrative, built an achievement gallery for student competition awards, and crafted mobile-first lead inquiry pathways. The result was a modern production company profile with a 98+ Google Lighthouse performance score and instant load speeds, effectively digitalizing Allegro's regional brand presence. If I did it again, I would integrate an embedded trial-lesson booking scheduler with Google Calendar sync to eliminate back-and-forth manual WhatsApp scheduling.",
-      "images": [
-        "projects/allegro/allegro_1.png",
-        "projects/allegro/allegro_2.png",
-        "projects/allegro/allegro_3.png",
-        "projects/allegro/allegro_4.png",
-        "projects/allegro/allegro_5.png"
-      ]
-    },
-    "source": "https://github.com/michaeldavidsinn/allegromusic",
-    "demo": "https://allegromusic.vercel.app"
-  },
-  {
-    "title": "Mandiri Langgeng Perkasa (MLP)",
-    "categories": [
-      "Full-Stack Web"
-    ],
-    "imageSrc": "projects/project_alpwebdev.png",
-    "description": "Architected a full-stack B2B digital catalog and customer inquiry platform for a leading ceramic supplier in East Kalimantan, transitioning physical inventory to an interactive web portal.",
-    "skills": [
-      "PHP",
-      "MySQL",
-      "JavaScript",
-      "HTML/CSS"
-    ],
-    "detail": {
-      "isModal": true,
-      "year": "2024",
-      "role": "Full-Stack Backend Engineer",
-      "longDescription": "For East Kalimantan ceramic distributor Mandiri Langgeng Perkasa whose sales reps relied on bulky physical product binders to conduct wholesale B2B client meetings, I chose a custom PHP and relational MySQL web portal over generic Shopify templates — prioritizing granular wholesale pricing tiers and multi-category ceramic spec filters. I designed normalized relational database schemas in MySQL, built administrative CRUD inventory management interfaces, and developed responsive product discovery views for retail and wholesale buyers. The result was replacing physical binders with an interactive digital catalog holding hundreds of ceramic SKUs, accelerating client inquiry cycles and product lookup times. If I did it again, I would implement client-side indexed search (e.g., Fuse.js or Algolia) to enable instant multi-attribute ceramic filtering without page reloads.",
-      "images": [
-        "projects/mlp/mlp_1.png",
-        "projects/mlp/mlp_2.png",
-        "projects/mlp/mlp_3.png",
-        "projects/mlp/mlp_4.png"
-      ]
-    },
-    "source": "https://github.com/michaeldavidsinn/ALP_Web-Development.git"
-  },
-  {
-    "title": "EduLiving",
-    "badge": "🎮 Gamified Zoo Learning",
-    "categories": [
-      "Game & Interactive",
-      "Full-Stack Web"
-    ],
-    "imageSrc": "projects/project_eduliving.png",
-    "description": "Built an interactive gamified educational platform for zoological park visitors, featuring dynamic trivia challenges, digital collectible rewards, and real-time score tracking.",
-    "skills": [
-      "PHP",
-      "MySQL",
-      "JavaScript",
-      "CSS"
-    ],
-    "detail": {
-      "isModal": true,
-      "year": "2024",
-      "role": "Frontend & UI Developer",
-      "longDescription": "In a 48-hour rapid prototyping hackathon challenged to boost engagement among younger zoological park visitors, I chose a lightweight gamified web trivia app with digital collectible badges rather than requiring a native app store download — trading native sensors for zero-friction browser onboarding via QR codes. I engineered responsive quiz progression interfaces, built dynamic local state handlers for collectible animal badges, and connected backend score persistence using PHP and MySQL. The result was a fully functional live game demo delivered within the 48-hour deadline, successfully tested by hackathon attendees with an average session completion rate of over 80%. If I did it again, I would implement Service Worker-based PWA caching so kids could continue playing games in areas of the zoo with complete cellular dead zones.",
-      "images": [
-        "projects/eduliving/eduliving_1.png",
-        "projects/eduliving/eduliving_2.png",
-        "projects/eduliving/eduliving_3.png",
-        "projects/eduliving/eduliving_4.png"
-      ]
-    },
-    "source": "https://github.com/jhwrwe/11_Mana-KPKu_EduLiving.git"
-  },
-  {
-    "title": "DigPro",
-    "categories": [
-      "Full-Stack Web"
-    ],
-    "imageSrc": "projects/project_digpro.png",
-    "description": "Developed an MVP digital marketplace connecting local SMEs with verified content creators, featuring automated onboarding workflows, subscription pipelines, and lead tracking.",
-    "skills": [
-      "PHP",
-      "MySQL",
-      "JavaScript",
-      "CSS"
-    ],
-    "detail": {
-      "isModal": true,
-      "year": "2024",
-      "role": "Full-Stack Web Developer",
-      "longDescription": "In developing an MVP marketplace platform designed to bridge commercial matchmaking between local SMEs and verified regional digital content creators, I chose a streamlined monolithic PHP/MySQL architecture over a distributed microservice setup — trading hypothetical long-term scalability for rapid prototype iteration and immediate deployment. I designed relational database schemas for creator service listings, engineered onboarding and subscription tracking workflows, and built role-based administrative dashboards. The result was an operational MVP marketplace that enabled pilot SMEs to browse creator packages, submit project inquiries, and track deal stages. If I did it again, I would integrate automated escrow payment webhooks into the initial release rather than handling post-inquiry payment verification manually.",
-      "images": [
-        "projects/digpro/digpro_1.png",
-        "projects/digpro/digpro_2.png",
-        "projects/digpro/digpro_3.png",
-        "projects/digpro/digpro_4.png"
-      ]
-    },
-    "source": "https://github.com/LouisSetyandaru/Web_DEI.git"
-  },
-  {
-    "title": "De Sauge",
-    "categories": [
-      "Full-Stack Web"
-    ],
-    "imageSrc": "projects/project_desauge.png",
-    "description": "Engineered a bespoke e-commerce storefront for an artisanal food brand, implementing responsive product showcases, interactive cart management, and seamless customer order workflows.",
-    "skills": [
-      "JavaScript",
-      "HTML5",
-      "CSS3",
-      "E-Commerce"
-    ],
-    "detail": {
-      "isModal": true,
-      "year": "2024",
-      "role": "Frontend & Web Developer",
-      "longDescription": "For artisanal food brand De Sauge requiring a bespoke online storefront to showcase curated culinary products without high ongoing platform fees, I chose a custom vanilla JavaScript, HTML5, and CSS3 storefront architecture rather than paying recurring Shopify fees — trading pre-built apps for total design freedom and zero monthly overhead. I engineered mobile-first product detail showcases, developed responsive client-side cart management logic, and streamlined direct-to-order WhatsApp checkout pathways. The result was an elegant e-commerce storefront with zero third-party dependencies, sub-second page loads, and seamless mobile purchasing flows. If I did it again, I would integrate headless CMS content schemas (e.g., Sanity) so the brand owner could update seasonal product pricing without code edits.",
-      "images": [
-        "projects/desauge/desauge_1.png",
-        "projects/desauge/desauge_2.png",
-        "projects/desauge/desauge_3.png",
-        "projects/desauge/desauge_4.png"
-      ]
-    },
-    "source": "https://github.com/michaeldavidsinn/desauge.git"
   }
 ]

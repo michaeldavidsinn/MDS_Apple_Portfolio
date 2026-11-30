@@ -22,7 +22,7 @@ export const Experience = () => {
 
     return (
         <section className={styles.container} id="experience">
-            <h2 className={styles.title}>EXPERIENCE & SKILLS</h2>
+            <h2 className={styles.title}>Experience & Skills</h2>
             
             <div className={styles.content}>
                 {/* Bagian Kiri: Skills Grid */}

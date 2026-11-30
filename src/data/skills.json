@@ -1,13 +1,8 @@
 [
   {
-    "title": "Python",
-    "imageSrc": "skills/python.png",
-    "category": "ai"
-  },
-  {
-    "title": "PyTorch",
-    "imageSrc": "skills/pytorch.png",
-    "category": "ai"
+    "title": "Swift",
+    "imageSrc": "skills/swift.webp",
+    "category": "mobile"
   },
   {
     "title": "Core ML",
@@ -15,118 +10,68 @@
     "category": "ai"
   },
   {
+    "title": "Python",
+    "imageSrc": "skills/python.webp",
+    "category": "ai"
+  },
+  {
+    "title": "PyTorch",
+    "imageSrc": "skills/pytorch.webp",
+    "category": "ai"
+  },
+  {
     "title": "OpenCV",
-    "imageSrc": "skills/opencv.png",
+    "imageSrc": "skills/opencv.webp",
     "category": "ai"
-  },
-  {
-    "title": "Scikit-Learn",
-    "imageSrc": "skills/scikitlearn.png",
-    "category": "ai"
-  },
-  {
-    "title": "MATLAB",
-    "imageSrc": "skills/MATLAB.png",
-    "category": "ai"
-  },
-  {
-    "title": "Swift",
-    "imageSrc": "skills/swift.png",
-    "category": "mobile"
   },
   {
     "title": "SpriteKit",
-    "imageSrc": "skills/spritekit.png",
+    "imageSrc": "skills/spritekit.webp",
     "category": "mobile"
   },
   {
     "title": "Flutter",
-    "imageSrc": "skills/flutter.png",
-    "category": "mobile"
-  },
-  {
-    "title": "Dart",
-    "imageSrc": "skills/dart.png",
-    "category": "mobile"
-  },
-  {
-    "title": "Kotlin",
-    "imageSrc": "skills/kotlin.png",
-    "category": "mobile"
-  },
-  {
-    "title": "Java",
-    "imageSrc": "skills/java.png",
+    "imageSrc": "skills/flutter.webp",
     "category": "mobile"
   },
   {
     "title": "React",
-    "imageSrc": "skills/react.png",
+    "imageSrc": "skills/react.webp",
     "category": "web"
   },
   {
     "title": "TypeScript",
-    "imageSrc": "skills/typescript.svg.png",
+    "imageSrc": "skills/typescript.svg.webp",
     "category": "web"
   },
   {
     "title": "JavaScript",
-    "imageSrc": "skills/js.png",
-    "category": "web"
-  },
-  {
-    "title": "HTML5",
-    "imageSrc": "skills/html.png",
-    "category": "web"
-  },
-  {
-    "title": "CSS3",
-    "imageSrc": "skills/css.png",
-    "category": "web"
-  },
-  {
-    "title": "Node.js",
-    "imageSrc": "skills/node.png",
+    "imageSrc": "skills/js.webp",
     "category": "web"
   },
   {
     "title": "Laravel",
-    "imageSrc": "skills/laravel.png",
+    "imageSrc": "skills/laravel.webp",
     "category": "web"
   },
   {
     "title": "PHP",
-    "imageSrc": "skills/php.png",
+    "imageSrc": "skills/php.webp",
     "category": "web"
   },
   {
     "title": "Electron",
-    "imageSrc": "skills/electron.svg.png",
+    "imageSrc": "skills/electron.svg.webp",
     "category": "web"
   },
   {
     "title": "MySQL",
-    "imageSrc": "skills/mysql.png",
-    "category": "tools"
-  },
-  {
-    "title": "PostgreSQL",
-    "imageSrc": "skills/postgresql.svg.webp",
-    "category": "tools"
-  },
-  {
-    "title": "Firebase",
-    "imageSrc": "skills/firebase.png",
-    "category": "tools"
-  },
-  {
-    "title": "Google Cloud",
-    "imageSrc": "skills/googlecloud.png",
+    "imageSrc": "skills/mysql.webp",
     "category": "tools"
   },
   {
     "title": "GitHub",
-    "imageSrc": "skills/github.png",
+    "imageSrc": "skills/github.webp",
     "category": "tools"
   }
 ]

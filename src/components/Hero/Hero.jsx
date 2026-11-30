@@ -36,7 +36,7 @@ export const Hero = () => {
             <span className={styles.statusDotPing} />
             <span className={styles.statusDot} />
           </span>
-          <span>Available for Applied AI & Software Engineering Roles</span>
+          <span>Available for iOS & On-Device AI Engineering Roles</span>
         </motion.div>
 
         <motion.h1 variants={itemVariants} className={styles.title}>
@@ -45,9 +45,9 @@ export const Hero = () => {
         </motion.h1>
 
         <motion.p variants={itemVariants} className={styles.description}>
-          Applied AI & Software Engineer (Coder at the Apple Developer Academy). I architect
-          intelligent, production-grade digital products—bridging applied AI/computer vision
-          pipelines with high-performance native Apple mobile and full-stack web platforms.
+          iOS & On-Device AI Engineer (Coder at the Apple Developer Academy). I build native
+          Apple applications that integrate local Core ML models, edge vision pipelines, and
+          reliable Swift concurrency architectures.
         </motion.p>
 
         <motion.div variants={itemVariants} className={styles.buttonContainer}>
@@ -81,18 +81,18 @@ export const Hero = () => {
         {/* Apple-Style Quick Metrics / Impact Highlights */}
         <motion.div variants={itemVariants} className={styles.statsBar}>
           <div className={styles.statItem}>
-            <span className={styles.statValue}>Applied AI & Vision</span>
-            <span className={styles.statLabel}>YOLO11 • PyTorch • Core ML</span>
-          </div>
-          <div className={styles.statDivider} />
-          <div className={styles.statItem}>
             <span className={styles.statValue}>Apple Dev Academy</span>
-            <span className={styles.statLabel}>Cohort 2026</span>
+            <span className={styles.statLabel}>Cohort 2026 • iOS Coder</span>
           </div>
           <div className={styles.statDivider} />
           <div className={styles.statItem}>
-            <span className={styles.statValue}>200+ Industrial POs</span>
-            <span className={styles.statLabel}>Production ERP</span>
+            <span className={styles.statValue}>2 Apps on App Store</span>
+            <span className={styles.statLabel}>BasketYuk & Dogtective</span>
+          </div>
+          <div className={styles.statDivider} />
+          <div className={styles.statItem}>
+            <span className={styles.statValue}>On-Device AI</span>
+            <span className={styles.statLabel}>Core ML • Local SLM • YOLO11</span>
           </div>
         </motion.div>
       </motion.div>
@@ -119,7 +119,7 @@ export const Hero = () => {
           whileTap={{ scale: 0.97, cursor: "grabbing" }}
         >
           <img
-            src={getImageurl("hero/mds_face.JPG")}
+            src={getImageurl("hero/mds_face.webp")}
             alt="Michael David Sin"
             className={styles.heroImg}
             draggable="false" /* Mencegah bug bawaan browser saat mendrag gambar */

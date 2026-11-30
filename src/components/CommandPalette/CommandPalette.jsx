@@ -24,7 +24,7 @@ export const CommandPalette = ({ isOpen, setIsOpen }) => {
       id: "experience",
       category: "Navigation",
       title: "View Experience & Skills",
-      subtitle: "Timeline and 22+ technical proficiencies",
+      subtitle: "Timeline and 15+ core technical proficiencies",
       icon: "⚡",
       perform: () => {
         document.getElementById("experience")?.scrollIntoView({ behavior: "smooth" });
@@ -44,7 +44,7 @@ export const CommandPalette = ({ isOpen, setIsOpen }) => {
       id: "certificates",
       category: "Navigation",
       title: "Certifications",
-      subtitle: "cPanel, BNSP Programmer, and CEFR B2",
+      subtitle: "BNSP Programmer, CEFR B2, and cPanel",
       icon: "🏆",
       perform: () => {
         document.getElementById("certificates")?.scrollIntoView({ behavior: "smooth" });
@@ -109,7 +109,7 @@ export const CommandPalette = ({ isOpen, setIsOpen }) => {
       subtitle: "Connect on LinkedIn",
       icon: "💼",
       perform: () => {
-        window.open("https://linkedin.com/in/michael-david-sin-907682245", "_blank", "noopener,noreferrer");
+        window.open("https://www.linkedin.com/in/michael-david-sin-3b3aab256/", "_blank", "noopener,noreferrer");
       },
     },
   ];

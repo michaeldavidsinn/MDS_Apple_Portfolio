@@ -1,81 +1,81 @@
 [
   {
     "role": "iOS Developer / Coder",
-    "organisation": "Apple Developer Academy",
+    "organisation": "Apple Developer Academy @ UC",
     "startDate": "March 2026",
     "endDate": "December 2026",
     "experiences": [
-      "Engineering native iOS applications leveraging Swift, SwiftUI, and modern concurrency frameworks",
-      "Collaborating within multidisciplinary teams (Design, Business, Engineering) using Apple's Challenge Based Learning (CBL) methodology",
-      "Designing scalable mobile architectures adhering strictly to Apple's Human Interface Guidelines (HIG)"
+      "Building native iOS applications using Swift, SwiftUI, and modern async/await concurrency",
+      "Integrating Edge AI and machine learning workflows on iOS with Core ML and Apple Vision",
+      "Collaborating in multidisciplinary teams (Design, Business, Engineering) under Apple's Challenge Based Learning (CBL) framework"
     ],
-    "imageSrc": "history/ADA.png"
+    "imageSrc": "history/ADA.webp"
   },
   {
-    "role": "Software Engineer",
+    "role": "Software Engineer (Part-time / Remote)",
     "organisation": "WEPEKA.id",
     "startDate": "September 2025",
     "endDate": "Present",
     "experiences": [
-      "Architecting and optimizing high-performance responsive web platforms and robust backend REST APIs",
-      "Implementing scalable state management and modular component architectures to elevate user experience"
+      "Developing and maintaining responsive web frontends and RESTful API endpoints",
+      "Refactoring modular UI components and improving client-side state handling and load performance"
     ],
-    "imageSrc": "history/wepeka.png"
+    "imageSrc": "history/wepeka.webp"
   },
   {
-    "role": "Software Engineer (Contract)",
+    "role": "Software Developer (Contract)",
     "organisation": "Ubinkayu Indonesia",
     "startDate": "June 2025",
     "endDate": "November 2025",
     "experiences": [
-      "Architected and delivered the enterprise Purchase Order (PO) management system, tracking 200+ orders end-to-end",
-      "Digitized factory-to-executive workflows, eliminating manual paper logging across multiple departmental tiers",
-      "Built and deployed the company's official corporate digital presence for international wood export logistics"
+      "Architected and delivered the internal PO & production tracking system (React, TypeScript, Electron), processing 200+ purchase orders",
+      "Digitized factory-to-executive status logging and integrated an AI business assistant for operational inquiries",
+      "Built and deployed the official corporate web presence for international wood export logistics"
     ],
-    "imageSrc": "history/ubinkayu.png"
+    "imageSrc": "history/ubinkayu.webp"
   },
   {
-    "role": "Freelance Web Developer",
-    "organisation": "Self-Employed",
+    "role": "Web Developer (Freelance)",
+    "organisation": "Independent",
     "startDate": "July 2023",
     "endDate": "December 2024",
     "experiences": [
-      "Engineered and shipped bespoke web platforms and responsive portfolios for 6+ creative professionals and commercial clients with 100% on-time delivery",
-      "Architected lightweight frontends in React, modern JavaScript, and CSS3, ensuring cross-browser responsiveness, high performance, and clean DOM structures"
+      "Designed and deployed custom responsive portfolio websites for creative professionals",
+      "Built clean, lightweight frontends using modern JavaScript, React, and CSS3"
     ],
-    "imageSrc": "skills/react.png"
+    "imageSrc": "skills/react.webp"
   },
   {
-    "role": "Data Analyst & Growth Specialist",
+    "role": "Digital Analytics & Growth (Intern)",
     "organisation": "Foy Clinic",
     "startDate": "June 2024",
     "endDate": "May 2025",
     "experiences": [
-      "Conducted digital channel performance analytics and customer acquisition tracking to drive data-informed decisions",
-      "Optimized digital conversion funnels and audience engagement through metrics-driven content strategies"
+      "Analyzed digital marketing channels and customer inquiry data to improve appointment booking flows",
+      "Created performance reports and optimization recommendations for online brand presence"
     ],
-    "imageSrc": "history/foy.png"
+    "imageSrc": "history/foy.webp"
   },
   {
-    "role": "Hackfest Participant & Developer",
-    "organisation": "GDG Hackfest",
+    "role": "Hackfest Participant",
+    "organisation": "GDG Hackfest Surabaya",
     "startDate": "April 2024",
     "endDate": "April 2024",
     "experiences": [
-      "Engineered rapid-prototype tech solutions under a 48-hour competitive hackathon organized by Google Developer Groups",
-      "Designed responsive UI components and structured relational database schemas under high-velocity sprint cycles"
+      "Collaborated in a 48-hour competitive hackathon organized by Google Developer Groups",
+      "Built an interactive gamified web prototype with rapid UI and database schema design"
     ],
-    "imageSrc": "history/hackfesting.png"
+    "imageSrc": "history/hackfesting.webp"
   },
   {
-    "role": "Student Mentor (IMT)",
+    "role": "Student Mentor (Informatics)",
     "organisation": "Universitas Ciputra",
     "startDate": "June 2023",
     "endDate": "June 2024",
     "experiences": [
-      "Mentored junior Informatics students in foundational programming, problem-solving, and software engineering concepts",
-      "Coordinated departmental technical workshops and onboarding events for incoming cohorts"
+      "Assisted junior students with foundational programming concepts, algorithms, and practical debugging",
+      "Helped organize peer learning sessions and departmental technical workshops"
     ],
-    "imageSrc": "history/mentoring.png"
+    "imageSrc": "history/mentoring.webp"
   }
 ]

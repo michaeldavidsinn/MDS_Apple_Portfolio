@@ -27,7 +27,7 @@ export const About = () => {
 
     return (
         <section className={styles.container} id="about">
-            <h2 className={styles.sectionTitle}>ABOUT</h2>
+            <h2 className={styles.sectionTitle}>About</h2>
             
             <motion.div 
                 className={styles.bentoGrid}
@@ -47,7 +47,7 @@ export const About = () => {
                         <h3>Who I Am</h3>
                     </div>
                     <p>
-                        I am an Applied AI & Software Engineer specializing in computer vision pipelines, machine learning model optimization, and their production deployment across native Apple ecosystems (Swift/Core ML) and full-stack web architectures. With hands-on experience training YOLO11 architectures and delivering enterprise production software, I bridge applied AI with real-world engineering.
+                        I am an iOS & On-Device AI Engineer with a background in Informatics from Universitas Ciputra and practical training as a Coder at Apple Developer Academy. I focus on building native iOS apps with Swift & SwiftUI, integrating local machine learning models via Core ML and Edge AI runtimes, and connecting robust backend services when needed.
                     </p>
                 </motion.div>
 
@@ -62,10 +62,10 @@ export const About = () => {
                         <h3>Profile</h3>
                     </div>
                     <ul className={styles.list}>
-                        <li><strong>Role:</strong> Applied AI & Software Engineer</li>
-                        <li><strong>Focus:</strong> Computer Vision, Core ML, iOS & Full-Stack</li>
+                        <li><strong>Role:</strong> iOS & On-Device AI Engineer</li>
+                        <li><strong>Focus:</strong> Swift, SwiftUI, Core ML, Edge AI & Mobile</li>
                         <li><strong>Base:</strong> Surabaya, Indonesia</li>
-                        <li><strong>Status:</strong> Open to Full-Time Roles (AI / SWE) & Freelance</li>
+                        <li><strong>Status:</strong> Open to Full-Time iOS / Mobile Roles</li>
                     </ul>
                 </motion.div>
 
@@ -82,7 +82,7 @@ export const About = () => {
                     <div className={styles.timeline}>
                         <div className={styles.timelineItem}>
                             <h4>Apple Developer Academy</h4>
-                            <p>Cohort 2026 • iOS Development & Design</p>
+                            <p>Cohort 2026 • iOS Development, Swift & CBL</p>
                         </div>
                         <div className={styles.timelineItem}>
                             <h4>Universitas Ciputra Surabaya</h4>
@@ -103,16 +103,16 @@ export const About = () => {
                     </div>
                     <ul className={styles.list}>
                         <li>
-                            <strong>BNSP Certified Programmer</strong>
-                            <span>National Competency</span>
+                            <strong>Apple Developer Academy</strong>
+                            <span>Learner & Coder (Cohort 2026)</span>
                         </li>
                         <li>
-                            <strong>English Proficiency</strong>
-                            <span>CEFR B2 Certified</span>
+                            <strong>BNSP Certified Programmer</strong>
+                            <span>National Competency Standard</span>
                         </li>
                         <li>
                             <strong>Student Mentor</strong>
-                            <span>Informatics UC (2023 - Present)</span>
+                            <span>Informatics UC (Jun 2023 - Jun 2024)</span>
                         </li>
                     </ul>
                 </motion.div>
