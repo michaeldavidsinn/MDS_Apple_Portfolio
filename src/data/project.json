@@ -36,6 +36,45 @@
     "source": "https://github.com/michaeldavidsinn/Pawsitive"
   },
   {
+    "title": "Lume Style",
+    "badge": "\ud83d\udc57 On-Device Fashion AI \u2022 App Store",
+    "categories": [
+      "Apple Academy",
+      "AI & Machine Learning",
+      "iOS & Mobile"
+    ],
+    "appIcon": "appicon/icon_lume.webp",
+    "description": "An intelligent on-device personal styling assistant for iOS 18 published on the App Store. Combines Apple Vision body/face analysis, CoreMotion gyro calibration, AVFoundation smart luminance camera, on-device Qwen LLM via llama.cpp, and Core ML garment segmentation.",
+    "skills": [
+      "Swift 6",
+      "SwiftUI",
+      "Local LLM / SLM",
+      "Apple Vision",
+      "Core ML",
+      "AVFoundation",
+      "SwiftData"
+    ],
+    "detail": {
+      "isModal": true,
+      "portraitLayout": true,
+      "year": "2026",
+      "role": "iOS & On-Device AI Engineer (Apple Developer Academy)",
+      "problem": "Selecting suitable outfits for specific occasions often creates friction when users struggle to match physical attributes (Color Season & body silhouette) with event dresscodes, while cloud-based fashion apps pose privacy risks for sensitive personal photos and body measurements.",
+      "solution": "Engineered a 100% offline, privacy-first styling assistant on iOS 18. Combined Apple Vision Framework (body pose landmarks for 5 silhouette ratios and face landmarks for 12 Color Seasons) with AVFoundation luminance detection, a locally quantized Qwen LLM via llama.cpp for instant offline fashion reasoning, and Core ML garment segmentation for visual commerce integration.",
+      "contribution": "Architected the end-to-end iOS application in Swift 6 & SwiftUI with Observation Framework, implemented the AVFoundation custom camera stream with real-time luminance detection and CoreMotion gyro leveling, integrated the on-device LLM reasoning pipeline (generating fit rationales offline), and built the SwiftData local persistence schema.",
+      "takeaway": "Running local LLM fashion reasoning alongside multi-frame computer vision pipelines demands strict memory lifecycle management; offloading vision requests to background actors ensured smooth 60 FPS camera previews during live scanning.",
+      "images": [
+        "projects/lume/lume_1.webp",
+        "projects/lume/lume_2.webp",
+        "projects/lume/lume_3.webp",
+        "projects/lume/lume_4.webp"
+      ]
+    },
+    "source": "https://github.com/C5-A2/Challenge-5",
+    "appStoreUrl": "https://apps.apple.com/app/lume-style/id6826263172",
+    "status": "active"
+  },
+  {
     "title": "BasketYuk",
     "badge": "\ud83d\udcf1 App Store | 100+ Downloads",
     "categories": [
