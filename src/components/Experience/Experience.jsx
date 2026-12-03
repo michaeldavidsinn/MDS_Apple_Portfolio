@@ -1,115 +1,108 @@
 import { motion } from "framer-motion";
-import PropTypes from "prop-types"; // Ditambahkan untuk validasi propTypes (Bebas error ESLint)
+import PropTypes from "prop-types";
 import skills from "../../data/skills.json";
 import history from "../../data/history.json";
 import { getImageurl } from "../../utils";
 import styles from "./Experience.module.css";
 
+const SKILL_GROUPS = [
+    {
+        id: "mobile",
+        icon: "📱",
+        title: "Mobile Development",
+        subtitle: "Native iOS, Apple frameworks & cross-platform UI",
+    },
+    {
+        id: "ai",
+        icon: "🧠",
+        title: "Applied AI & Machine Learning",
+        subtitle: "On-device inference, computer vision & LLM APIs",
+    },
+    {
+        id: "web",
+        icon: "💻",
+        title: "Web & Desktop Engineering",
+        subtitle: "RESTful web backends, standalone ERP & reactive frontends",
+    },
+    {
+        id: "tools",
+        icon: "🗄️",
+        title: "Backend, Database & Server",
+        subtitle: "Relational schema architecture, Linux hosting & Git workflows",
+    },
+];
+
 export const Experience = () => {
-    // Varian animasi untuk efek stagger (muncul bergantian)
-    const containerVariants = {
-        hidden: { opacity: 0 },
-        visible: {
-            opacity: 1,
-            transition: { staggerChildren: 0.15 }
-        }
+    const itemVariants = {
+        hidden: { opacity: 0, y: 24 },
+        visible: { opacity: 1, y: 0, transition: { duration: 0.45, ease: "easeOut" } },
     };
 
-    const itemVariants = {
-        hidden: { opacity: 0, y: 30 },
-        visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } }
+    const handleMouseMove = (e) => {
+        const rect = e.currentTarget.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        e.currentTarget.style.setProperty("--mouse-x", `${x}px`);
+        e.currentTarget.style.setProperty("--mouse-y", `${y}px`);
     };
 
     return (
         <section className={styles.container} id="experience">
-            <h2 className={styles.title}>Experience & Skills</h2>
-            
-            <div className={styles.content}>
-                {/* Bagian Kiri: Skills Grid */}
-                <motion.div 
-                    className={styles.skillsContainer}
-                    variants={containerVariants}
-                    initial="hidden"
-                    whileInView="visible"
-                    viewport={{ once: true, amount: 0.2 }}
-                >
-                    {/* Kelompok 1: Applied AI & Machine Learning */}
-                    <h3 className={styles.subTitle}>Applied AI & Machine Learning</h3>
-                    <div className={styles.skills} style={{ marginBottom: "2.2rem" }}>
-                        {skills
-                            .filter(skill => skill.category === "ai")
-                            .map((skill, id) => (
-                                <motion.div key={id} className={styles.skillCard} variants={itemVariants}>
-                                    <div className={styles.skillImageContainer}> 
-                                        <img src={getImageurl(skill.imageSrc)} alt={skill.title} />
-                                    </div>
-                                    <p>{skill.title}</p>
-                                </motion.div>
-                            ))}
-                    </div>
+            <div className={styles.sectionHeader}>
+                <h2 className={styles.title}>Experience & Skills</h2>
+                <p className={styles.sectionSubtitle}>
+                    Professional engineering journey and core technical stack across mobile, applied AI, and scalable backend systems.
+                </p>
+            </div>
 
-                    {/* Kelompok 2: Native Mobile & Apple Ecosystem */}
-                    <h3 className={styles.subTitle}>Mobile & Apple Ecosystem</h3>
-                    <div className={styles.skills} style={{ marginBottom: "2.2rem" }}>
-                        {skills
-                            .filter(skill => skill.category === "mobile")
-                            .map((skill, id) => (
-                                <motion.div key={id} className={styles.skillCard} variants={itemVariants}>
-                                    <div className={styles.skillImageContainer}> 
-                                        <img src={getImageurl(skill.imageSrc)} alt={skill.title} />
-                                    </div>
-                                    <p>{skill.title}</p>
-                                </motion.div>
-                            ))}
-                    </div>
+            {/* 1. ATAS: Full-Width Asymmetric Timeline (0% Ruang Kosong) */}
+            <div className={styles.timelineSection}>
+                <div className={styles.blockHeader}>
+                    <span className={styles.blockEyebrow}>Work Experience</span>
+                </div>
 
-                    {/* Kelompok 3: Full-Stack Web Development */}
-                    <h3 className={styles.subTitle}>Full-Stack Web Development</h3>
-                    <div className={styles.skills} style={{ marginBottom: "2.2rem" }}>
-                        {skills
-                            .filter(skill => skill.category === "web")
-                            .map((skill, id) => (
-                                <motion.div key={id} className={styles.skillCard} variants={itemVariants}>
-                                    <div className={styles.skillImageContainer}> 
-                                        <img src={getImageurl(skill.imageSrc)} alt={skill.title} />
-                                    </div>
-                                    <p>{skill.title}</p>
-                                </motion.div>
-                            ))}
-                    </div>
+                <ul className={styles.timelineList}>
+                    {history.map((historyItem, id) => {
+                        const isPresent = historyItem.endDate.toLowerCase() === "present";
+                        const dateLabel =
+                            historyItem.startDate === historyItem.endDate
+                                ? historyItem.startDate
+                                : `${historyItem.startDate} – ${historyItem.endDate}`;
 
-                    {/* Kelompok 4: Cloud, Database & Tools */}
-                    <h3 className={styles.subTitle}>Cloud, Database & Tools</h3>
-                    <div className={styles.skills}>
-                        {skills
-                            .filter(skill => skill.category === "tools")
-                            .map((skill, id) => (
-                                <motion.div key={id} className={styles.skillCard} variants={itemVariants}>
-                                    <div className={styles.skillImageContainer}> 
-                                        <img src={getImageurl(skill.imageSrc)} alt={skill.title} />
-                                    </div>
-                                    <p>{skill.title}</p>
-                                </motion.div>
-                            ))}
-                    </div>
-                </motion.div>
+                        return (
+                            <motion.li
+                                key={id}
+                                className={styles.timelineRow}
+                                variants={itemVariants}
+                                initial="hidden"
+                                whileInView="visible"
+                                viewport={{ once: true, amount: "some" }}
+                            >
+                                {/* Kolom Kiri (Desktop): Tanggal & Status */}
+                                <div className={styles.dateColumn}>
+                                    <span className={styles.dateText}>{dateLabel}</span>
+                                    {isPresent && (
+                                        <span className={styles.currentBadge}>
+                                            <span className={styles.currentDot} />
+                                            Current
+                                        </span>
+                                    )}
+                                </div>
 
-                {/* Bagian Kanan: Timeline History */}
-                <motion.div 
-                    className={styles.historyContainer}
-                    variants={containerVariants}
-                    initial="hidden"
-                    whileInView="visible"
-                    viewport={{ once: true, amount: 0.2 }}
-                >
-                    <h3 className={styles.subTitle}>Journey</h3>
-                    <ul className={styles.history}>
-                        {history.map((historyItem, id) => (
-                            <motion.li key={id} className={styles.historyItem} variants={itemVariants}>
-                                {/* Titik pada garis waktu */}
-                                <div className={styles.timelineDot}></div>
-                                
-                                <div className={styles.historyCard}>
+                                {/* Kolom Tengah: Garis Vertikal & Titik Timeline */}
+                                <div className={styles.railColumn} aria-hidden="true">
+                                    <div
+                                        className={`${styles.timelineDot} ${
+                                            isPresent ? styles.timelineDotActive : ""
+                                        }`}
+                                    />
+                                </div>
+
+                                {/* Kolom Kanan: Kartu Pengalaman Lebar & Proporsional */}
+                                <div
+                                    className={styles.historyCard}
+                                    onMouseMove={handleMouseMove}
+                                >
                                     <div className={styles.historyHeader}>
                                         <img
                                             src={getImageurl(historyItem.imageSrc)}
@@ -117,12 +110,23 @@ export const Experience = () => {
                                             className={styles.companyLogo}
                                         />
                                         <div className={styles.historyItemDetails}>
-                                            <h3>{historyItem.role}</h3>
+                                            <div className={styles.titleRow}>
+                                                <h3>{historyItem.role}</h3>
+                                                {/* Tampil hanya pada layar tablet/mobile saat kolom tanggal kiri disembunyikan */}
+                                                <div className={styles.mobileMeta}>
+                                                    {isPresent && (
+                                                        <span className={styles.currentBadge}>
+                                                            <span className={styles.currentDot} />
+                                                            Current
+                                                        </span>
+                                                    )}
+                                                    <span className={styles.mobileDate}>{dateLabel}</span>
+                                                </div>
+                                            </div>
                                             <h4>{historyItem.organisation}</h4>
-                                            <p className={styles.date}>{`${historyItem.startDate} - ${historyItem.endDate}`}</p>
                                         </div>
                                     </div>
-                                    
+
                                     <ul className={styles.achievements}>
                                         {historyItem.experiences.map((experience, idx) => (
                                             <li key={idx}>{experience}</li>
@@ -130,15 +134,60 @@ export const Experience = () => {
                                     </ul>
                                 </div>
                             </motion.li>
-                        ))}
-                    </ul>
-                </motion.div>
+                        );
+                    })}
+                </ul>
+            </div>
+
+            {/* 2. BAWAH: Bento Grid Skills 2x2 (Responsif Penuh) */}
+            <div className={styles.skillsSection}>
+                <div className={styles.blockHeader}>
+                    <span className={styles.blockEyebrow}>Technical Stack</span>
+                </div>
+
+                <div className={styles.skillsBentoGrid}>
+                    {SKILL_GROUPS.map((group) => {
+                        const groupSkills = skills.filter((s) => s.category === group.id);
+                        return (
+                            <motion.div
+                                key={group.id}
+                                className={styles.skillBentoCard}
+                                variants={itemVariants}
+                                initial="hidden"
+                                whileInView="visible"
+                                viewport={{ once: true, amount: "some" }}
+                                onMouseMove={handleMouseMove}
+                            >
+                                <div className={styles.bentoHeader}>
+                                    <span className={styles.bentoIcon}>{group.icon}</span>
+                                    <div>
+                                        <h3 className={styles.bentoTitle}>{group.title}</h3>
+                                        <p className={styles.bentoSubtitle}>{group.subtitle}</p>
+                                    </div>
+                                </div>
+
+                                <div className={styles.skillPillsGrid}>
+                                    {groupSkills.map((skill, idx) => (
+                                        <div key={idx} className={styles.skillPill}>
+                                            <div className={styles.skillIconBox}>
+                                                <img
+                                                    src={getImageurl(skill.imageSrc)}
+                                                    alt={skill.title}
+                                                />
+                                            </div>
+                                            <span>{skill.title}</span>
+                                        </div>
+                                    ))}
+                                </div>
+                            </motion.div>
+                        );
+                    })}
+                </div>
             </div>
         </section>
     );
 };
 
-// Validasi PropTypes untuk memastikan kompilasi berjalan mulus tanpa peringatan linter
 Experience.propTypes = {
     skills: PropTypes.arrayOf(
         PropTypes.shape({
@@ -156,5 +205,5 @@ Experience.propTypes = {
             imageSrc: PropTypes.string.isRequired,
             experiences: PropTypes.arrayOf(PropTypes.string).isRequired,
         })
-    )
+    ),
 };

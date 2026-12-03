@@ -5,18 +5,33 @@
     "category": "mobile"
   },
   {
+    "title": "SpriteKit",
+    "imageSrc": "skills/spritekit.webp",
+    "category": "mobile"
+  },
+  {
+    "title": "Kotlin (Compose)",
+    "imageSrc": "skills/kotlin.webp",
+    "category": "mobile"
+  },
+  {
+    "title": "Flutter",
+    "imageSrc": "skills/flutter.webp",
+    "category": "mobile"
+  },
+  {
     "title": "Core ML",
     "imageSrc": "skills/coreml.png.webp",
     "category": "ai"
   },
   {
-    "title": "Python",
-    "imageSrc": "skills/python.webp",
+    "title": "PyTorch & CNN",
+    "imageSrc": "skills/pytorch.webp",
     "category": "ai"
   },
   {
-    "title": "PyTorch",
-    "imageSrc": "skills/pytorch.webp",
+    "title": "Gemini API",
+    "imageSrc": "history/google.webp",
     "category": "ai"
   },
   {
@@ -25,14 +40,19 @@
     "category": "ai"
   },
   {
-    "title": "SpriteKit",
-    "imageSrc": "skills/spritekit.webp",
-    "category": "mobile"
+    "title": "Python",
+    "imageSrc": "skills/python.webp",
+    "category": "ai"
   },
   {
-    "title": "Flutter",
-    "imageSrc": "skills/flutter.webp",
-    "category": "mobile"
+    "title": "Laravel",
+    "imageSrc": "skills/laravel.webp",
+    "category": "web"
+  },
+  {
+    "title": "Electron",
+    "imageSrc": "skills/electron.svg.webp",
+    "category": "web"
   },
   {
     "title": "React",
@@ -50,23 +70,23 @@
     "category": "web"
   },
   {
-    "title": "Laravel",
-    "imageSrc": "skills/laravel.webp",
-    "category": "web"
-  },
-  {
     "title": "PHP",
     "imageSrc": "skills/php.webp",
     "category": "web"
   },
   {
-    "title": "Electron",
-    "imageSrc": "skills/electron.svg.webp",
-    "category": "web"
-  },
-  {
     "title": "MySQL",
     "imageSrc": "skills/mysql.webp",
+    "category": "tools"
+  },
+  {
+    "title": "Node.js",
+    "imageSrc": "skills/node.webp",
+    "category": "tools"
+  },
+  {
+    "title": "cPanel",
+    "imageSrc": "certificates/logo/logo_cpanel.webp",
     "category": "tools"
   },
   {

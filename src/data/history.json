@@ -1,81 +1,80 @@
 [
   {
-    "role": "iOS Developer / Coder",
-    "organisation": "Apple Developer Academy @ UC",
+    "role": "iOS Developer Intern",
+    "organisation": "Apple Developer Academy",
     "startDate": "March 2026",
-    "endDate": "December 2026",
+    "endDate": "Present",
     "experiences": [
-      "Building native iOS applications using Swift, SwiftUI, and modern async/await concurrency",
-      "Integrating Edge AI and machine learning workflows on iOS with Core ML and Apple Vision",
-      "Collaborating in multidisciplinary teams (Design, Business, Engineering) under Apple's Challenge Based Learning (CBL) framework"
+      "Constructed a diverse portfolio of 5 iOS applications using Swift, encompassing 2 interactive games and 2 advanced AI-driven utility tools",
+      "Integrated Large Language Models (LLMs) and Core ML to implement on-device artificial intelligence, reducing inference latency by 32% (averaging 12.97 ms) for seamless user experiences",
+      "Collaborated within a 5-person project group across tight sprint deadlines to ship fully functional applications while managing shared Xcode and TestFlight repositories"
     ],
     "imageSrc": "history/ADA.webp"
   },
   {
-    "role": "Software Engineer (Part-time / Remote)",
-    "organisation": "WEPEKA.id",
-    "startDate": "September 2025",
-    "endDate": "Present",
+    "role": "Mobile & Backend Developer",
+    "organisation": "BasketYuk.id",
+    "startDate": "February 2026",
+    "endDate": "June 2026",
     "experiences": [
-      "Developing and maintaining responsive web frontends and RESTful API endpoints",
-      "Refactoring modular UI components and improving client-side state handling and load performance"
+      "Managed the iOS application and Laravel backend, optimizing database queries to process large-scale statistics for an active ecosystem of 27,000+ members (22,000 players, 758 clubs, and 6,400+ matches)",
+      "Formulated efficient data fetching mechanisms for total and average leaderboard systems without relying on hardware scaling",
+      "Integrated the Gemini API for AI-driven match and player performance analytics across tournament events, deploying a high-performance app that secured 3 App Store approvals"
     ],
-    "imageSrc": "history/wepeka.webp"
+    "imageSrc": "appicon/icon_basketyuk.webp"
   },
   {
-    "role": "Software Developer (Contract)",
-    "organisation": "Ubinkayu Indonesia",
+    "role": "AI / Computer Vision Researcher",
+    "organisation": "Thesis Project (Universitas Ciputra)",
+    "startDate": "February 2026",
+    "endDate": "June 2026",
+    "experiences": [
+      "Engineered an AI-driven dog care recommendation prototype, training a YOLO-based Convolutional Neural Network (CNN) on a robust dataset of 5,439 images to map subtle behaviors to actionable instructions",
+      "Achieved a high model accuracy of 0.869 mAP50 for deep behavior and emotion detection, ensuring reliable and practical real-world performance"
+    ],
+    "imageSrc": "appicon/icon_dogemotion.webp"
+  },
+  {
+    "role": "Mobile App Developer",
+    "organisation": "STRYD App Project",
+    "startDate": "January 2026",
+    "endDate": "June 2026",
+    "experiences": [
+      "Collaborated on a high-fidelity mobile application interface, delivering 20+ interactive screens that strictly adhered to team design standards and responsive UI/UX principles",
+      "Programmed offline-capable mapping utilizing OpenStreetMap (OSM) via Jetpack Compose, accelerating map rendering and data load times by 20–30 seconds compared to standard online API reliance"
+    ],
+    "imageSrc": "skills/kotlin.webp"
+  },
+  {
+    "role": "Mobile App Developer",
+    "organisation": "PT. UbinKayu Indonesia",
     "startDate": "June 2025",
     "endDate": "November 2025",
     "experiences": [
-      "Architected and delivered the internal PO & production tracking system (React, TypeScript, Electron), processing 200+ purchase orders",
-      "Digitized factory-to-executive status logging and integrated an AI business assistant for operational inquiries",
-      "Built and deployed the official corporate web presence for international wood export logistics"
+      "Spearheaded the transition from manual legacy workflows to digital operations by developing a standalone Electron desktop ERP client, guiding adoption for 34 internal staff members",
+      "Designed the Purchase Order (PO) module to process daily export-import transactions, utilizing offline-first architecture to ensure operational stability without internet dependency"
     ],
     "imageSrc": "history/ubinkayu.webp"
   },
   {
-    "role": "Web Developer (Freelance)",
-    "organisation": "Independent",
-    "startDate": "July 2023",
-    "endDate": "December 2024",
-    "experiences": [
-      "Designed and deployed custom responsive portfolio websites for creative professionals",
-      "Built clean, lightweight frontends using modern JavaScript, React, and CSS3"
-    ],
-    "imageSrc": "skills/react.webp"
-  },
-  {
-    "role": "Digital Analytics & Growth (Intern)",
-    "organisation": "Foy Clinic",
-    "startDate": "June 2024",
-    "endDate": "May 2025",
-    "experiences": [
-      "Analyzed digital marketing channels and customer inquiry data to improve appointment booking flows",
-      "Created performance reports and optimization recommendations for online brand presence"
-    ],
-    "imageSrc": "history/foy.webp"
-  },
-  {
-    "role": "Hackfest Participant",
-    "organisation": "GDG Hackfest Surabaya",
+    "role": "HACKFEST 2024 Finalist",
+    "organisation": "Google Developer Groups (GDG)",
     "startDate": "April 2024",
     "endDate": "April 2024",
     "experiences": [
-      "Collaborated in a 48-hour competitive hackathon organized by Google Developer Groups",
-      "Built an interactive gamified web prototype with rapid UI and database schema design"
+      "Selected as a National Finalist in HACKFEST 2024 by engineering a gamified interactive web application using Laravel and MySQL within an intensive 10-day sprint"
     ],
     "imageSrc": "history/hackfesting.webp"
   },
   {
-    "role": "Student Mentor (Informatics)",
-    "organisation": "Universitas Ciputra",
-    "startDate": "June 2023",
-    "endDate": "June 2024",
+    "role": "Web Developer & Database Developer",
+    "organisation": "PT. Perdana Mandiri Balikpapan",
+    "startDate": "December 2023",
+    "endDate": "January 2024",
     "experiences": [
-      "Assisted junior students with foundational programming concepts, algorithms, and practical debugging",
-      "Helped organize peer learning sessions and departmental technical workshops"
+      "Architected normalized MySQL schemas comprising relational tables and engineered core Laravel backend APIs to build an e-commerce catalog for a ceramic distributor",
+      "Developed RESTful API endpoints and optimized backend logic to deliver a fully functional catalog application capable of handling 500+ product SKUs"
     ],
-    "imageSrc": "history/mentoring.webp"
+    "imageSrc": "skills/laravel.webp"
   }
 ]

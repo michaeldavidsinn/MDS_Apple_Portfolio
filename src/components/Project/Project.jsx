@@ -10,7 +10,7 @@ const CATEGORIES = [
   "AI & Machine Learning",
   "iOS & Mobile",
   "Game & Interactive",
-  "Full-Stack Web"
+  "Web & Desktop"
 ];
 
 export const Project = () => {

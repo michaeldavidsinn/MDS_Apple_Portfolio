@@ -34,7 +34,7 @@ export const CommandPalette = ({ isOpen, setIsOpen }) => {
       id: "about",
       category: "Navigation",
       title: "About Me",
-      subtitle: "Bento overview, credentials & Apple Academy",
+      subtitle: "Profile, Universitas Ciputra (CGPA 3.45) & Apple Academy",
       icon: "💻",
       perform: () => {
         document.getElementById("about")?.scrollIntoView({ behavior: "smooth" });

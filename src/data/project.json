@@ -1,31 +1,31 @@
 [
   {
     "title": "Pawsitive",
-    "badge": "\ud83e\udde0 Flagship Edge AI \u2022 Apple Academy",
+    "badge": "🧠 On-Device AI • 12.97ms Core ML",
     "categories": [
       "Apple Academy",
       "AI & Machine Learning",
       "iOS & Mobile"
     ],
     "appIcon": "appicon/icon_pawsitive.webp",
-    "description": "An offline Edge AI iOS app built at Apple Developer Academy. Combines a Core ML emotion detection model, Apple Vision breed recognition, and an on-device quantized Meta Llama 3.2 1B SLM for pet care advice without cloud dependencies.",
+    "description": "An offline Edge AI iOS utility built at Apple Developer Academy. Integrates Core ML emotion inference (reducing latency by 32%, averaging 12.97 ms), Apple Vision breed recognition, and an on-device quantized Llama 3.2 1B LLM.",
     "skills": [
       "Swift",
       "Core ML",
-      "Apple Vision",
       "Local LLM / SLM",
+      "Apple Vision",
       "SwiftData",
       "Edge AI"
     ],
     "detail": {
       "isModal": true,
       "portraitLayout": true,
-      "year": "2026",
-      "role": "iOS & Edge AI Developer (Apple Developer Academy)",
-      "problem": "Pet owners frequently need behavior insights outdoors without reliable internet access, while cloud AI APIs introduce monthly costs and latency.",
-      "solution": "Built a 100% offline pipeline using Core ML for vision inference, Apple Vision for breed identification, and llama.cpp wrapped in a Swift actor to run a quantized Llama 3.2 1B model locally. Results are saved offline with SwiftData.",
-      "contribution": "Trained and converted the vision model to Core ML, integrated the local SLM runtime via Swift concurrency, and designed the reactive SwiftUI interface.",
-      "takeaway": "Running a 1B model on-device requires careful memory budget management; caching prompt embeddings and optimizing thermal load are key next iterations.",
+      "year": "Mar 2026 – Present",
+      "role": "iOS Developer Intern (Apple Developer Academy)",
+      "problem": "Pet owners frequently need instant behavior insights outdoors without reliable internet access, while cloud AI APIs introduce latency and recurring costs.",
+      "solution": "Built a 100% offline on-device AI pipeline combining optimized Core ML vision inference (32% latency reduction, averaging 12.97 ms), Apple Vision breed classification, and a quantized Llama 3.2 1B model via llama.cpp with SwiftData persistence.",
+      "contribution": "Integrated Core ML and on-device LLM pipelines using Swift concurrency, optimized model quantization to cut inference latency by 32%, and collaborated in a 5-person sprint group across shared Xcode and TestFlight repositories.",
+      "takeaway": "Running an on-device LLM alongside Core ML requires strict memory budget management; caching prompt embeddings and tuning quantization kept interactions responsive.",
       "images": [
         "projects/pawsitive/pawsitive_1.webp",
         "projects/pawsitive/pawsitive_2.webp",
@@ -37,32 +37,32 @@
   },
   {
     "title": "Lume Style",
-    "badge": "\ud83d\udc57 On-Device Fashion AI \u2022 App Store",
+    "badge": "👗 On-Device Fashion AI • App Store",
     "categories": [
       "Apple Academy",
       "AI & Machine Learning",
       "iOS & Mobile"
     ],
     "appIcon": "appicon/icon_lume.webp",
-    "description": "An intelligent on-device personal styling assistant for iOS 18 published on the App Store. Combines Apple Vision body/face analysis, CoreMotion gyro calibration, AVFoundation smart luminance camera, on-device Qwen LLM via llama.cpp, and Core ML garment segmentation.",
+    "description": "An intelligent on-device personal styling utility for iOS published on the App Store. Combines Apple Vision body/face analysis, CoreMotion gyro calibration, AVFoundation luminance camera, on-device Qwen LLM, and Core ML segmentation.",
     "skills": [
       "Swift 6",
       "SwiftUI",
       "Local LLM / SLM",
-      "Apple Vision",
       "Core ML",
+      "Apple Vision",
       "AVFoundation",
       "SwiftData"
     ],
     "detail": {
       "isModal": true,
       "portraitLayout": true,
-      "year": "2026",
-      "role": "iOS & On-Device AI Engineer (Apple Developer Academy)",
-      "problem": "Selecting suitable outfits for specific occasions often creates friction when users struggle to match physical attributes (Color Season & body silhouette) with event dresscodes, while cloud-based fashion apps pose privacy risks for sensitive personal photos and body measurements.",
-      "solution": "Engineered a 100% offline, privacy-first styling assistant on iOS 18. Combined Apple Vision Framework (body pose landmarks for 5 silhouette ratios and face landmarks for 12 Color Seasons) with AVFoundation luminance detection, a locally quantized Qwen LLM via llama.cpp for instant offline fashion reasoning, and Core ML garment segmentation for visual commerce integration.",
-      "contribution": "Architected the end-to-end iOS application in Swift 6 & SwiftUI with Observation Framework, implemented the AVFoundation custom camera stream with real-time luminance detection and CoreMotion gyro leveling, integrated the on-device LLM reasoning pipeline (generating fit rationales offline), and built the SwiftData local persistence schema.",
-      "takeaway": "Running local LLM fashion reasoning alongside multi-frame computer vision pipelines demands strict memory lifecycle management; offloading vision requests to background actors ensured smooth 60 FPS camera previews during live scanning.",
+      "year": "Mar 2026 – Present",
+      "role": "iOS Developer Intern (Apple Developer Academy)",
+      "problem": "Selecting suitable outfits for specific occasions creates friction when matching Color Season and body silhouette with dress codes, while cloud fashion apps expose sensitive personal photos.",
+      "solution": "Engineered a 100% offline, privacy-first styling utility on iOS. Combined Apple Vision landmarks (5 silhouette ratios & 12 Color Seasons) with AVFoundation luminance detection, an on-device quantized Qwen LLM via llama.cpp, and Core ML garment segmentation.",
+      "contribution": "Architected the iOS app in Swift 6 & SwiftUI within a 5-person sprint team, built the custom AVFoundation & CoreMotion camera pipeline, integrated on-device LLM reasoning, and shipped via TestFlight to the App Store.",
+      "takeaway": "Offloading multi-frame computer vision requests to background Swift actors ensured smooth 60 FPS camera previews alongside local LLM inference.",
       "images": [
         "projects/lume/lume_1.webp",
         "projects/lume/lume_2.webp",
@@ -75,32 +75,33 @@
     "status": "active"
   },
   {
-    "title": "BasketYuk",
-    "badge": "\ud83d\udcf1 App Store | 100+ Downloads",
+    "title": "BasketYuk.id",
+    "badge": "📱 27,000+ Members • 3× App Store",
     "categories": [
       "iOS & Mobile",
-      "Full-Stack Web"
+      "AI & Machine Learning",
+      "Web & Desktop"
     ],
     "appIcon": "appicon/icon_basketyuk.webp",
-    "description": "A live mobile platform on the iOS App Store serving Indonesian basketball communities, featuring tournament brackets, club administration, team rosters, and payment gateway integration.",
+    "description": "Production iOS & Laravel basketball platform serving an active ecosystem of 27,000+ members (22,000 players, 758 clubs, 6,400+ matches), featuring optimized leaderboards, Gemini API analytics, and 3 App Store approvals.",
     "appStoreUrl": "https://apps.apple.com/id/app/basketyuk-id/id6763760296",
-    "status": "active",
     "skills": [
-      "Flutter",
+      "iOS",
       "Laravel",
       "MySQL",
-      "AWS S3",
-      "Payment Gateway"
+      "Gemini API",
+      "Flutter",
+      "AWS S3"
     ],
     "detail": {
       "isModal": true,
       "portraitLayout": true,
-      "year": "2024 - Present",
+      "year": "Feb 2026 – Jun 2026",
       "role": "Mobile & Backend Developer",
-      "problem": "Amateur basketball tournament coordinators were managing schedules, scoring sheets, and registration payments manually across spreadsheets and chat groups.",
-      "solution": "Shipped a cross-platform mobile client with a centralized Laravel REST API. Integrated automated tournament bracket generation, Tripay payment webhook processing, and cloud media storage on AWS S3.",
-      "contribution": "Designed the relational database schema, developed core API endpoints in Laravel, built the mobile UI in Flutter, and managed the Apple App Store release process.",
-      "takeaway": "Currently working on replacing polling endpoints with WebSocket channels to provide instant scoreboard updates during live games.",
+      "problem": "Processing tournament statistics, total/average leaderboards, and player performance evaluations across 27,000+ members, 758 clubs, and 6,400+ matches strained database queries without expensive hardware scaling.",
+      "solution": "Managed the iOS application and Laravel backend, formulating optimized MySQL data-fetching mechanisms for total and average leaderboards without hardware scaling, and integrated the Gemini API for automated AI match and player performance analytics.",
+      "contribution": "Optimized relational database queries for 22,000+ player records, built Gemini API tournament evaluation features, maintained mobile client & payment/S3 integrations, and deployed stable releases securing 3 App Store approvals.",
+      "takeaway": "Strategic query optimization and server-side aggregation unlocked fast total and average leaderboard computations at scale without vertical hardware upgrades.",
       "images": [
         "projects/basketyuk/basketyuk_1.webp",
         "projects/basketyuk/basketyuk_2.webp",
@@ -123,14 +124,14 @@
   },
   {
     "title": "Dogtective Riddle",
-    "badge": "\ud83c\udfae 2D SpriteKit Game \u2022 App Store",
+    "badge": "🎮 2D SpriteKit Game • App Store",
     "categories": [
       "Apple Academy",
       "iOS & Mobile",
       "Game & Interactive"
     ],
     "appIcon": "appicon/icon_dogtective.webp",
-    "description": "A 2D narrative detective mystery puzzle game published on the Apple App Store, built with Swift and SpriteKit during an Apple Developer Academy sprint.",
+    "description": "An interactive 2D narrative detective mystery game published on the Apple App Store, built natively with Swift and SpriteKit during a 5-person Apple Developer Academy sprint.",
     "appStoreUrl": "https://apps.apple.com/app/dogtective-riddle/id6768240824",
     "skills": [
       "Swift",
@@ -143,11 +144,11 @@
       "isModal": true,
       "portraitLayout": false,
       "year": "2026",
-      "role": "iOS & Gameplay Developer (Apple Developer Academy)",
-      "problem": "Designing a casual 15-minute story-driven puzzle game that launches instantly with minimal memory footprint and zero third-party engine overhead.",
-      "solution": "Built entirely using Apple's native 2D SpriteKit framework and state machines instead of heavier game engines, keeping the binary small and adhering strictly to Apple HIG.",
-      "contribution": "Engineered scene transitions, district map navigation, clue-deduction puzzle mechanics, and inventory state persistence in a collaborative team repository.",
-      "takeaway": "Building an external JSON level parser early on would have made scene and puzzle iteration much faster than coordinate-based positioning.",
+      "role": "iOS Developer Intern (Apple Developer Academy)",
+      "problem": "Designing a story-driven detective puzzle game that launches instantaneously on iOS with minimal memory footprint and zero third-party engine overhead.",
+      "solution": "Built natively using Apple's 2D SpriteKit framework and deterministic state machines instead of heavy external engines, keeping binary size small and adhering to Apple HIG.",
+      "contribution": "Engineered scene transitions, district map navigation, clue-deduction puzzle mechanics, and inventory state persistence while managing shared Xcode and TestFlight repositories in a 5-person team.",
+      "takeaway": "Structuring modular scene state machines early accelerated multi-developer iteration under tight Academy sprint deadlines.",
       "images": [
         "projects/dogtective/dogtective_1.webp",
         "projects/dogtective/dogtective_2.webp",
@@ -163,28 +164,28 @@
   },
   {
     "title": "Dog Emotion Recognition System",
-    "badge": "\ud83c\udf93 Undergraduate Thesis \u2022 AI & Vision",
+    "badge": "🎓 Thesis AI • 0.869 mAP50",
     "categories": [
       "AI & Machine Learning",
       "iOS & Mobile"
     ],
     "appIcon": "appicon/icon_dogemotion.webp",
-    "description": "Undergraduate thesis at Universitas Ciputra deploying fine-tuned YOLO11n on DogFACS standards. Evaluated across 3,163 curated images with FastAPI & Ngrok cloud inference to a Flutter client, achieving 0.869 mAP@50 and 18.4ms server inference.",
+    "description": "AI-driven dog care recommendation prototype trained using a YOLO-based Convolutional Neural Network (CNN) on a robust dataset of 5,439 images, achieving 0.869 mAP50 for deep behavior and emotion detection.",
     "skills": [
-      "YOLO11",
+      "YOLO11 (CNN)",
       "Python",
-      "Flutter",
+      "PyTorch",
       "Computer Vision",
-      "PyTorch"
+      "Flutter"
     ],
     "detail": {
       "isModal": true,
-      "year": "2026",
-      "role": "AI & Mobile Engineer (Thesis)",
-      "problem": "Dog owners frequently misinterpret non-verbal canine stress and aggression cues (e.g. projection bias), increasing bite risks. Existing computer vision studies often suffered from background noise bias and lacked standardized Action Unit mapping.",
-      "solution": "Engineered a single-stage YOLO11n pipeline mapped to the Dog Facial Action Coding System (DogFACS: Happy, Alert, Angry). Built a cloud inference prototype connecting an iPhone client to a FastAPI server with MPS acceleration.",
-      "contribution": "Curated and annotated 3,163 cleaned images from 5,595 raw samples with 15% ROI face padding, trained YOLO11n (0.869 mAP@50, 0.803 F1-score on test set, 18.4ms GPU inference), built the Flutter mobile client, and conducted UAT with 2 professional trainers and 5 dog owners.",
-      "takeaway": "While static face detection achieved high accuracy, expert evaluation revealed that static single frames cannot capture dynamic behavioral context; on-device Core ML video sequence tracking was recommended as the next milestone.",
+      "year": "Feb 2026 – Jun 2026",
+      "role": "AI / Computer Vision Researcher (Thesis)",
+      "problem": "Dog owners frequently misinterpret subtle non-verbal canine stress and behavioral cues, increasing bite risks and lacking actionable care guidance.",
+      "solution": "Engineered an AI-driven dog care recommendation prototype, training a YOLO-based Convolutional Neural Network (YOLO11n) mapped to DogFACS behavioral standards to translate subtle canine expressions into actionable care instructions.",
+      "contribution": "Trained and evaluated the YOLO-based CNN across a robust dataset of 5,439 images with ROI facial mapping, achieving 0.869 mAP50 accuracy for deep behavior and emotion detection, and integrated FastAPI inference with a mobile client.",
+      "takeaway": "Standardized behavioral mapping paired with clean ROI preprocessing delivered reliable 0.869 mAP50 real-world accuracy; continuous Core ML video tracking is the natural next step.",
       "images": [
         "projects/dog_emotion/dog_1.webp",
         "projects/dog_emotion/dog_2.webp",
@@ -195,14 +196,14 @@
   },
   {
     "title": "Should I Really?",
-    "badge": "\ud83c\udfae Educational Sim \u2022 Apple Academy",
+    "badge": "🎮 Interactive Game • Apple Academy",
     "categories": [
       "Apple Academy",
       "iOS & Mobile",
       "Game & Interactive"
     ],
     "appIcon": "appicon/icon_shouldireally.webp",
-    "description": "An interactive digital literacy simulation iOS app developed at Apple Developer Academy with Swift, modeling social media decision dilemmas across high school student scenarios.",
+    "description": "An interactive digital literacy simulation game developed at Apple Developer Academy using Swift, modeling social media decision dilemmas across branching student scenarios.",
     "skills": [
       "Swift",
       "iOS",
@@ -214,11 +215,11 @@
       "isModal": true,
       "portraitLayout": true,
       "year": "2026",
-      "role": "iOS & Core Logic Developer (Apple Developer Academy)",
-      "problem": "High school students struggle with consequences of digital oversharing when taught purely through passive lectures and traditional slides.",
-      "solution": "Created an interactive branching social feed simulation in pure Swift where user caption and framing choices produce dynamic narrative consequences.",
-      "contribution": "Implemented the feed UI, developed the dual-metric scoring engine, wrote unit tests for game logic, and integrated VoiceOver accessibility support.",
-      "takeaway": "User testing with educators highlighted the importance of clear end-of-round feedback over complex scoring formulas.",
+      "role": "iOS Developer Intern (Apple Developer Academy)",
+      "problem": "High school students struggle to grasp real-world consequences of digital oversharing when taught solely through passive lectures and static slides.",
+      "solution": "Created an interactive branching social feed simulation game in native Swift where user caption and framing choices trigger dynamic narrative consequences.",
+      "contribution": "Implemented the interactive feed UI, engineered the dual-metric scoring engine, wrote XCTest unit tests for core game logic, and integrated VoiceOver accessibility in a 5-person sprint group.",
+      "takeaway": "Testing with educators highlighted the value of clear end-of-round narrative feedback alongside accessible UI controls.",
       "images": [
         "projects/shouldireally/shouldireally_1.webp",
         "projects/shouldireally/shouldireally_2.webp",
@@ -233,28 +234,28 @@
     "source": "https://github.com/deusgvrl/should-i-really.git"
   },
   {
-    "title": "Ubinkayu Production ERP & Logistics",
-    "badge": "\ud83c\udfe2 Client Project \u2022 200+ POs Processed",
+    "title": "Ubinkayu Desktop ERP & PO System",
+    "badge": "🏢 Electron ERP • 34 Internal Staff",
     "categories": [
-      "Full-Stack Web"
+      "Web & Desktop"
     ],
     "imageSrc": "projects/ubinkayu/ubinkayu_1.webp",
-    "description": "Custom production management, PO tracking system, and corporate logistics web portal built for PT Ubinkayu Indonesia, digitizing manufacturing workflows across 200+ purchase orders.",
+    "description": "Standalone offline-first Electron desktop ERP client built for PT. UbinKayu Indonesia, digitizing legacy manual workflows and daily export-import Purchase Orders (PO) for 34 internal staff members.",
     "skills": [
       "Electron",
+      "Offline-First",
       "React",
-      "Node.js",
       "TypeScript",
-      "REST API"
+      "Node.js"
     ],
     "detail": {
       "isModal": true,
-      "year": "2025",
-      "role": "Full-Stack Developer (Contract)",
-      "problem": "Factory operators and executive leadership relied on fragmented paper logs across physical production sites, leading to multi-day purchase order reconciliation bottlenecks.",
-      "solution": "Architected a desktop Electron & React web platform with role-tailored workflows (photo progress verification for factory floor, financial/stock dashboards for executives), deployed the official corporate logistics portal, and integrated an AI business query assistant.",
-      "contribution": "Architected the frontend in React & TypeScript, packaged the desktop build in Electron, built inventory and PO tracking for 200+ production orders, and shipped the company corporate presence.",
-      "takeaway": "Factory floor connectivity is unpredictable; implementing local-first SQLite sync before cloud upload ensures zero progress logging downtime.",
+      "year": "Jun 2025 – Nov 2025",
+      "role": "Mobile App Developer (PT. UbinKayu Indonesia)",
+      "problem": "34 internal staff members relied on manual paper-based legacy workflows across factory and office operations, while unstable internet connectivity threatened daily export-import transaction stability.",
+      "solution": "Spearheaded the transition to digital operations by developing a standalone Electron desktop ERP client featuring an offline-first Purchase Order (PO) module for daily export-import transactions without internet dependency.",
+      "contribution": "Designed and engineered the standalone Electron ERP client and offline-first PO tracking module in React & TypeScript, and guided adoption across all 34 internal staff members.",
+      "takeaway": "Offline-first local persistence guaranteed operational stability for daily export-import PO workflows regardless of on-site network conditions.",
       "images": [
         "projects/ubinkayu/ubinkayu_1.webp",
         "projects/ubinkayu/ubinkayu_2.webp",
@@ -266,7 +267,7 @@
   },
   {
     "title": "GreenThumb",
-    "badge": "\ud83c\udf4e Apple Ecosystem \u2022 macOS & iOS",
+    "badge": "🍎 Apple Ecosystem • macOS & iOS",
     "categories": [
       "iOS & Mobile"
     ],

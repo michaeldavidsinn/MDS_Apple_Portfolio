@@ -34,7 +34,7 @@ export const About = () => {
                 variants={containerVariants}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true, margin: "-100px" }}
+                viewport={{ once: true, amount: "some" }}
             >
                 {/* Kartu 1: Bio & Core Focus (Lebar) */}
                 <motion.div 
@@ -47,7 +47,7 @@ export const About = () => {
                         <h3>Who I Am</h3>
                     </div>
                     <p>
-                        I am an iOS & On-Device AI Engineer with a background in Informatics from Universitas Ciputra and practical training as a Coder at Apple Developer Academy. I focus on building native iOS apps with Swift & SwiftUI, integrating local machine learning models via Core ML and Edge AI runtimes, and connecting robust backend services when needed.
+                        I am a Software Engineer with a Bachelor in Informatics Multimedia and Technology from Universitas Ciputra and industry training as an iOS Developer Intern at the Apple Developer Academy. My work spans native mobile engineering (Swift, Jetpack Compose, Flutter), applied AI (Core ML, on-device LLMs, YOLO CNNs, Gemini API), and resilient Laravel/MySQL backends & offline-first Electron ERP systems.
                     </p>
                 </motion.div>
 
@@ -62,10 +62,10 @@ export const About = () => {
                         <h3>Profile</h3>
                     </div>
                     <ul className={styles.list}>
-                        <li><strong>Role:</strong> iOS & On-Device AI Engineer</li>
-                        <li><strong>Focus:</strong> Swift, SwiftUI, Core ML, Edge AI & Mobile</li>
-                        <li><strong>Base:</strong> Surabaya, Indonesia</li>
-                        <li><strong>Status:</strong> Open to Full-Time iOS / Mobile Roles</li>
+                        <li><strong>Role:</strong> Software Engineer</li>
+                        <li><strong>Focus:</strong> Mobile (iOS, Swift), AI & Backend (Laravel)</li>
+                        <li><strong>Based in:</strong> Surabaya, Indonesia (Origin: Balikpapan)</li>
+                        <li><strong>Status:</strong> Open to Full-Time Engineering Roles</li>
                     </ul>
                 </motion.div>
 
@@ -81,12 +81,12 @@ export const About = () => {
                     </div>
                     <div className={styles.timeline}>
                         <div className={styles.timelineItem}>
-                            <h4>Apple Developer Academy</h4>
-                            <p>Cohort 2026 • iOS Development, Swift & CBL</p>
+                            <h4>Universitas Ciputra Surabaya</h4>
+                            <p>Bachelor in Informatics Multimedia and Technology (Aug 2022 – Jun 2026) • CGPA: 3.45 / 4.00</p>
                         </div>
                         <div className={styles.timelineItem}>
-                            <h4>Universitas Ciputra Surabaya</h4>
-                            <p>B.S. in Informatics (2022 - 2026)</p>
+                            <h4>Apple Developer Academy</h4>
+                            <p>iOS Developer Intern (Mar 2026 – Present) • 5 Swift Apps & On-Device AI</p>
                         </div>
                     </div>
                 </motion.div>
@@ -103,16 +103,16 @@ export const About = () => {
                     </div>
                     <ul className={styles.list}>
                         <li>
-                            <strong>Apple Developer Academy</strong>
-                            <span>Learner & Coder (Cohort 2026)</span>
+                            <strong>HACKFEST 2024 Finalist</strong>
+                            <span>Gamified Laravel & MySQL Web App (10-Day Sprint)</span>
                         </li>
                         <li>
                             <strong>BNSP Certified Programmer</strong>
-                            <span>National Competency Standard</span>
+                            <span>Official National Competency (Dec 2025)</span>
                         </li>
                         <li>
-                            <strong>Student Mentor</strong>
-                            <span>Informatics UC (Jun 2023 - Jun 2024)</span>
+                            <strong>cPanel Pro & CEFR B2 English</strong>
+                            <span>Server Admin (May 2026) & DPT B2 (Mar 2026)</span>
                         </li>
                     </ul>
                 </motion.div>

@@ -36,7 +36,7 @@ export const Hero = () => {
             <span className={styles.statusDotPing} />
             <span className={styles.statusDot} />
           </span>
-          <span>Available for iOS & On-Device AI Engineering Roles</span>
+          <span>Available for Software Engineering, Mobile (iOS) & AI Roles</span>
         </motion.div>
 
         <motion.h1 variants={itemVariants} className={styles.title}>
@@ -45,9 +45,9 @@ export const Hero = () => {
         </motion.h1>
 
         <motion.p variants={itemVariants} className={styles.description}>
-          iOS & On-Device AI Engineer (Coder at the Apple Developer Academy). I build native
-          Apple applications that integrate local Core ML models, edge vision pipelines, and
-          reliable Swift concurrency architectures.
+          Software Engineer specializing in native iOS (Swift), On-Device AI (Core ML & LLMs), and
+          high-scale Laravel backends. Currently an iOS Developer Intern at the Apple Developer
+          Academy shipping low-latency intelligent apps and production systems.
         </motion.p>
 
         <motion.div variants={itemVariants} className={styles.buttonContainer}>
@@ -82,17 +82,17 @@ export const Hero = () => {
         <motion.div variants={itemVariants} className={styles.statsBar}>
           <div className={styles.statItem}>
             <span className={styles.statValue}>Apple Dev Academy</span>
-            <span className={styles.statLabel}>Cohort 2026 • iOS Coder</span>
+            <span className={styles.statLabel}>iOS Intern • 5 Swift Apps</span>
           </div>
           <div className={styles.statDivider} />
           <div className={styles.statItem}>
-            <span className={styles.statValue}>2 Apps on App Store</span>
-            <span className={styles.statLabel}>BasketYuk & Dogtective</span>
+            <span className={styles.statValue}>3 App Store Apps</span>
+            <span className={styles.statLabel}>27,000+ Active Ecosystem Users</span>
           </div>
           <div className={styles.statDivider} />
           <div className={styles.statItem}>
-            <span className={styles.statValue}>On-Device AI</span>
-            <span className={styles.statLabel}>Core ML • Local SLM • YOLO11</span>
+            <span className={styles.statValue}>Applied AI & ML</span>
+            <span className={styles.statLabel}>12.97ms Core ML • 0.869 mAP50</span>
           </div>
         </motion.div>
       </motion.div>
